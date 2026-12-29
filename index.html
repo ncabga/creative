@@ -8,7 +8,7 @@
 <meta name="description" content="Portfolio of Natalia Acosta Bello, urban designer and planner trained as an architect: master plans, public space, landscape and participation in Bogotá.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Gloock&display=swap">
 <style>
-:root{color-scheme:light;--peach:#fccd93;--terra:#b8472a;--green:#26392f;--gold:#e0ab45;--ink:#25302b;--soft:#5c645f;--line:#e4e2dd}
+:root{color-scheme:light;--peach:#fccd93;--tint:#fcdfb9;--terra:#b8472a;--green:#26392f;--gold:#e0ab45;--ink:#25302b;--soft:#5c645f;--line:#e4e2dd}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "DM Sans",Arial,sans-serif;overflow-x:clip}
@@ -31,9 +31,9 @@ nav a{text-decoration:none;font-weight:500;padding:10px 0}
 nav a:hover{text-decoration:underline}
 .hero h1{margin-top:auto;max-width:8.6em}
 .hero .d{text-wrap:pretty;margin-top:20px;max-width:33em}
-.go{align-self:flex-start;background:var(--peach);color:var(--ink);text-decoration:none;font-weight:700;padding:12px 24px;margin-top:26px}
+.go{align-self:flex-start;background:var(--tint);color:var(--ink);text-decoration:none;font-weight:700;padding:12px 24px;margin-top:26px}
 .go:hover{background:#fff}
-.hero small{position:absolute;right:max(16px,4vw);bottom:clamp(92px,9.4vw,164px);font-size:13px;background:#8f3520cc;padding:3px 9px}
+.hero small{position:absolute;right:max(16px,4vw);bottom:clamp(92px,9.4vw,164px);font-size:11px;background:#8f3520cc;padding:2px 7px}
 .idx .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px;padding-block:28px 12px}
 .idx a{text-decoration:none;border-left:3px solid var(--peach);padding:2px 0 2px 14px;line-height:1.35;font-weight:500}
 .idx a:hover{border-color:var(--terra)}
@@ -62,7 +62,7 @@ figcaption small{display:block;font-size:13px;color:var(--soft)}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:44px}
 .facts h3{border-left:3px solid var(--gold);padding-left:12px}
 .facts p{margin-top:8px;font-size:16px}
-.res{background:var(--peach);padding-block:clamp(52px,6.4vw,92px)}
+.res{background:var(--tint);padding-block:clamp(52px,6.4vw,92px)}
 .res .big{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px 56px;margin-bottom:44px}
 .res .big p{margin-top:16px}
 .res ul{list-style:none;padding:0;align-self:end}
@@ -80,6 +80,7 @@ dialog::backdrop{background:#1b2a22e6}
 dialog img{max-height:82vh;width:auto;margin:auto}
 dialog form{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 14px;font-size:15px}
 dialog button{font:inherit;font-weight:700;border:0;background:var(--green);color:#fff;min-height:44px;padding:0 20px;cursor:pointer}
+figcaption sup{line-height:0}figcaption sup a{text-decoration:none;padding:6px 6px 6px 1px}
 @media(max-width:900px){
 .proj .in,.res .big,.job,.more,.facts{grid-template-columns:minmax(0,1fr)}
 .idx .in{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -106,10 +107,10 @@ nav{justify-content:flex-start;gap:0 18px}
 <p>A green ring, a linear park over a buried avenue and four plazas open the district to the city, planted with native species.</p>
 <p><b>My role:</b> member of the design and drawing team, working on the urban and landscape proposal.</p></div>
 <div class="pics">
-<figure class="w6 r1"><button><img src="img/dctib-street.jpg" alt="Street-level render of the timber-coloured towers behind trees and people"></button><figcaption>The district from the street<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
-<figure class="w2 sq"><button><img src="img/dctib-plan.jpg" alt="Master plan drawing with streets, green areas and land uses"></button><figcaption>Master plan<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
-<figure class="w2 sq"><button><img src="img/dctib-building.jpg" alt="Aerial render of the proposed towers beside a tree-lined park"></button><figcaption>Building and plazas<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
-<figure class="w2 sq"><button><img src="img/dctib-passage.jpg" alt="Render of a planted passage between two timber-coloured buildings joined by a bridge"></button><figcaption>Passage between the buildings<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
+<figure class="w6 r1"><button><img src="img/dctib-street.jpg" alt="Street-level render of the timber-coloured towers behind trees and people"></button><figcaption>The district from the street<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w2 sq"><button><img src="img/dctib-plan.jpg" alt="Master plan drawing with streets, green areas and land uses"></button><figcaption>Master plan<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w2 sq"><button><img src="img/dctib-building.jpg" alt="Aerial render of the proposed towers beside a tree-lined park"></button><figcaption>Building and plazas<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w2 sq"><button><img src="img/dctib-passage.jpg" alt="Render of a planted passage between two timber-coloured buildings joined by a bridge"></button><figcaption>Passage between the buildings<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
 </div></div></section>
 <section class="proj " id="wetland"><div class="in">
 <p class="tag"><b>2018</b><span>Individual bachelor’s thesis</span></p>
@@ -118,9 +119,9 @@ nav{justify-content:flex-start;gap:0 18px}
 <p>My plan borrows the idea of the ecotone, the transition zone between two ecosystems, and turns a hard edge into a gradual change: water, reserve, public facilities, green corridors, neighbourhood.</p>
 <p>Drawn at four scales, from the savanna to the building, with AutoCAD, Rhinoceros and Adobe Suite.</p></div>
 <div class="pics">
-<figure class="w6"><button><img src="img/wetland-plan.jpg" alt="Axonometric drawing of a neighbourhood around a wetland, with housing blocks, trees, water and a raised walkway"></button><figcaption>Proposal for the wetland edge<small>Natalia Acosta Bello</small></figcaption></figure>
-<figure class="w3 fit"><button><img src="img/wetland-ecotone.jpg" alt="Diagram of a hard edge between wetland and city becoming a gradual transition"></button><figcaption>The ecotone concept<small>Natalia Acosta Bello</small></figcaption></figure>
-<figure class="w3 fit"><button><img src="img/wetland-history.jpg" alt="Two circular maps comparing hills and wetlands in Bogotá in 1650 BC and 2015"></button><figcaption>Bogotá in 1650 BC and in 2015<small>Natalia Acosta Bello. Data: elespectador.com, 2016</small></figcaption></figure>
+<figure class="w6"><button><img src="img/wetland-plan.jpg" alt="Axonometric drawing of a neighbourhood around a wetland, with housing blocks, trees, water and a raised walkway"></button><figcaption>Proposal for the wetland edge<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w3 fit"><button><img src="img/wetland-ecotone.jpg" alt="Diagram of a hard edge between wetland and city becoming a gradual transition"></button><figcaption>The ecotone concept<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w3 fit"><button><img src="img/wetland-history.jpg" alt="Two circular maps comparing hills and wetlands in Bogotá in 1650 BC and 2015"></button><figcaption>Bogotá in 1650 BC and in 2015<sup><a href="#credits" aria-label="See image credits">*</a></sup><small>Data: elespectador.com, 2016</small></figcaption></figure>
 </div></div></section>
 <section class="proj " id="southeast"><div class="in">
 <p class="tag"><b>2022–23</b><span>Professional practice</span></p>
@@ -128,9 +129,9 @@ nav{justify-content:flex-start;gap:0 18px}
 <p>Workshops with hundreds of participants helped define 32 neighbourhood projects for one of the city’s most underserved areas: parks, facilities and streets within a 30-minute city.</p>
 <p><b>My role:</b> project concepts, geodatabase, co-creation workshops, six community tables that I led, and the plans and images of the technical document.</p></div>
 <div class="pics">
-<figure class="w6"><button><img src="img/southeast-section.jpg" alt="Collage section of a neighbourhood square with trees, a playground, people and brick buildings"></button><figcaption>Section of the square in Tunjuelito<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
-<figure class="w3 fit"><button><img src="img/decree-axon.jpg" alt="Axonometric drawing of a creek park between city blocks with new public facilities"></button><figcaption>A park along the Zanjón de la Estrella creek<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
-<figure class="w3 r2"><button><img src="img/decree-map.jpg" alt="Printed map of the southeast sector with routes and notes drawn by hand"></button><figcaption>Working map, marked up by hand<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
+<figure class="w6"><button><img src="img/southeast-section.jpg" alt="Collage section of a neighbourhood square with trees, a playground, people and brick buildings"></button><figcaption>Section of the square in Tunjuelito<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w3 fit"><button><img src="img/decree-axon.jpg" alt="Axonometric drawing of a creek park between city blocks with new public facilities"></button><figcaption>A park along the Zanjón de la Estrella creek<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w3 r2"><button><img src="img/decree-map.jpg" alt="Printed map of the southeast sector with routes and notes drawn by hand"></button><figcaption>Working map, marked up by hand<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
 </div></div></section>
 <section class="proj " id="salitre"><div class="in">
 <p class="tag"><b>2025</b><span>Professional practice</span></p>
@@ -139,17 +140,22 @@ nav{justify-content:flex-start;gap:0 18px}
 <p>The result is a booklet with the projects residents asked for, led by a pedestrian crossing to connect the forest with its neighbourhoods.</p>
 <p><b>My role:</b> I co-designed and delivered the workshops and walks, made the visual material, and helped prepare, run and document the sessions.</p></div>
 <div class="pics">
-<figure class="w6"><button><img src="img/salitre-map.jpg" alt="Illustrated map in Spanish of the walk along the forest with four stops"></button><figcaption>Map of the urban walk<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
-<figure class="w3 r2"><button><img src="img/salitre-forest.jpg" alt="Residents sitting in a circle under trees during a workshop"></button><figcaption>Session in the forest<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
-<figure class="w3 r2"><button><img src="img/salitre-booklet.jpg" alt="Cover of the Brazo Salitre recommendations booklet"></button><figcaption>Booklet of recommendations<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
+<figure class="w6"><button><img src="img/salitre-map.jpg" alt="Illustrated map in Spanish of the walk along the forest with four stops"></button><figcaption>Map of the urban walk<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w3 r2"><button><img src="img/salitre-forest.jpg" alt="Residents sitting in a circle under trees during a workshop"></button><figcaption>Session in the forest<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w3 r2"><button><img src="img/salitre-booklet.jpg" alt="Cover of the Brazo Salitre recommendations booklet"></button><figcaption>Booklet of recommendations<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
 </div></div></section>
 <section class="exp" id="experience"><div class="in">
 <h2>Experience</h2>
-<div class="job"><span>Feb–Nov 2025, Oct 2022–Dec 2023</span><h3>Urban Planner</h3><p>District Planning Secretariat, Bogotá. Local planning and urban renewal regulation, geospatial analysis and community workshops.</p></div>
-<div class="job"><span>2024</span><h3>Senior Urban Designer</h3><p>Arquitectonica GEO, Miami and Bogotá. Led five public-space projects in Vietnam and the United States, with two international teams in different time zones.</p></div>
+<div class="job"><span>Feb–Nov 2025</span><h3>Urban Planner</h3><p>District Planning Secretariat, Bogotá. Urban renewal regulation, five workshops and two urban walks for the Brazo Salitre Urban Forest, and a research collaboration with universities.</p></div>
+<div class="job"><span>2024</span><h3>Landscape Architect</h3><p>Arquitectonica GEO, Miami and Bogotá. Led five public-space projects in Vietnam and the United States, with two international teams in different time zones.</p></div>
+<div class="job"><span>Oct 2022–Dec 2023</span><h3>Urban Planner</h3><p>District Planning Secretariat, Bogotá. Decree 524 of 2023 for the southeast sector: 32 neighbourhood projects, geospatial analysis and community workshops.</p></div>
 <div class="job"><span>Sep 2021–Sep 2022</span><h3>Urban Designer</h3><p>Bermúdez Arquitectos, Bogotá. Seven projects with nature-based solutions, including public space for universities and housing.</p></div>
 <div class="job"><span>Jan–Sep 2021</span><h3>Landscape Designer</h3><p>Paissá Waterscapes, Granada and Bogotá. Biopools, biofilters and rainwater harvesting in four projects, including the WCS research headquarters in Sucre, Colombia.</p></div>
-<div class="job"><span>2019–2021</span><h3>Architect</h3><p>Design offices in Bogotá</p></div>
+<div class="job"><span>Apr–Jun 2021</span><h3>Architect</h3><p>Burotec, Bogotá. Freelance lead for the design and development of a 3,000 m² office renovation for Primax.</p></div>
+<div class="job"><span>Nov–Dec 2020</span><h3>Architect</h3><p>Urbanittá, Bogotá. Landscape proposal for the Alma Viva metropolitan park competition in Villavicencio, as part of the design team.</p></div>
+<div class="job"><span>May 2020</span><h3>Architect</h3><p>Madak Ingeniería, Bogotá. Part of the team auditing the structuring of initiatives for Colombia’s Territorial Renewal Agency.</p></div>
+<div class="job"><span>Oct 2019–Apr 2020</span><h3>Architect</h3><p>RIR Arquitectos, Bogotá. Design, development and construction of architecture and urban projects, as part of the team.</p></div>
+<div class="job"><span>May–Sep 2019</span><h3>Architect</h3><p>Opera Inversiones Urbanas, Bogotá. Commercial interiors for Boho Food Market in Bogotá, Medellín and Cali (10,000 m²): design, quantities and budgets, as part of the team.</p></div>
 <div class="facts">
 <div><h3>Education</h3><p>MSc Urban Management, TU Berlin, since 2025 (DAAD scholarship)</p><p>Bachelor of Architecture, National University of Colombia, 2019</p><p>Exchange year, ENSA Paris La Villette, 2016–17, with a research fellowship and fieldwork in Paraguay</p></div>
 <div><h3>Languages</h3><p>Spanish, native</p><p>English C1, French B2, German A2</p></div>
@@ -173,14 +179,14 @@ nav{justify-content:flex-start;gap:0 18px}
 <p>I am open to new opportunities and collaborations in urban design, planning and architecture. Write to me by email or on LinkedIn. References are available on request.</p>
 <p class="links"><a href="mailto:acosta.bello@campus.tu-berlin.de">acosta.bello@campus.tu-berlin.de</a><a href="https://www.linkedin.com/in/natalia-carolina-acosta-bello-1817b9186/">LinkedIn</a></p></div></section>
 </main>
-<footer class="in"><p>Image credits: District Planning Secretariat of Bogotá (Brazo Salitre, Southeast Sector); Bermúdez Arquitectos and OMA (Science, Technology and Innovation District); Natalia Acosta Bello (header photo, Wetland and Housing).</p></footer>
+<footer class="in"><p id="credits">* Image credits: District Planning Secretariat of Bogotá; Bermúdez Arquitectos and OMA; Natalia Acosta Bello.</p></footer>
 <dialog id="view"><form method="dialog"><span id="cap"></span><button>Close</button></form><img id="full" alt=""></dialog>
 <script>
 {
   const view = document.getElementById('view'), full = document.getElementById('full'), cap = document.getElementById('cap');
   for (const b of document.querySelectorAll('figure button')) b.addEventListener('click', () => {
     const i = b.querySelector('img'), f = b.closest('figure').querySelector('figcaption').cloneNode(true);
-    f.querySelectorAll('small').forEach(s => s.prepend('. '));
+    f.querySelectorAll('sup').forEach(x => x.remove()); f.querySelectorAll('small').forEach(s => s.prepend('. '));
     full.src = i.src; full.alt = i.alt; cap.textContent = f.textContent;
     view.showModal();
   });
