@@ -50,8 +50,20 @@ nav a:hover{text-decoration:underline}
 .pics button:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
 .pics img{width:100%;height:auto}
 .sq img{aspect-ratio:1;object-fit:cover}.r2 img{aspect-ratio:4/3;object-fit:cover}
-.duo{display:grid;grid-template-columns:var(--a) var(--b);gap:26px 18px;align-items:start}
-.round img{aspect-ratio:1;object-fit:cover;border-radius:50%}
+.duo{display:grid;grid-template-columns:var(--r);gap:26px 18px;align-items:start}
+.full{grid-column:1/-1;margin-top:6px}
+.strip{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:10px;scrollbar-width:thin;scrollbar-color:var(--peach) transparent}
+.track:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.track figure{flex:none;scroll-snap-align:start}
+.track img{height:220px;object-fit:cover}
+.full button:not(.ar){all:unset;display:block;width:100%;cursor:zoom-in}
+.full button:not(.ar):focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.full img{width:100%}
+.pics .ar,.ar{all:unset;box-sizing:border-box;width:44px;height:220px;display:grid;place-items:center;font:400 38px/1 Gloock,Georgia,serif;color:var(--terra);background:#fcdfb999;cursor:pointer}
+.ar:hover{background:var(--tint)}
+.pics .ar:focus-visible,.ar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.pics .ar:disabled,.ar:disabled{opacity:.35;cursor:default}
 .fit img{aspect-ratio:4/3;object-fit:contain}
 #wetland .fit img{aspect-ratio:2}
 figcaption{font-size:15px;line-height:1.35;margin-top:8px}
@@ -61,6 +73,7 @@ figcaption small{display:block;font-size:13px;color:var(--soft)}
 .exp .edu{margin:clamp(48px,5.6vw,80px) 0 24px}
 .exp .pro{max-width:49em;margin-bottom:28px;text-wrap:pretty}
 .job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,6fr);gap:4px 32px;padding:16px 0;border-top:1px solid var(--line)}
+.mini{border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--soft)}
 .job span{color:var(--soft)}
 .job small{display:block;font-size:13px;color:#737874}
 .job p b{color:var(--terra)}
@@ -93,7 +106,7 @@ figcaption sup{line-height:0}figcaption sup a{text-decoration:none;padding:6px 6
 .hero::before{background:linear-gradient(#b8472a8c,#b8472ae6 45%,#b8472ae6 80%,#b8472a80)}
 nav{justify-content:flex-start;gap:0 18px}
 }
-@media(max-width:560px){.w3,.w2{grid-column:span 6}.duo{grid-template-columns:minmax(0,1fr)}.round{max-width:280px}.sq img{aspect-ratio:4/3}nav{gap:0;justify-content:space-between}nav a{font-size:14px}}
+@media(max-width:560px){.w3,.w2{grid-column:span 6}.duo{grid-template-columns:minmax(0,1fr)}.strip{gap:6px}.pics .ar,.ar{width:30px;height:180px}.track img{height:180px}.track figure{max-width:calc(100vw - 110px)}.sq img{aspect-ratio:4/3}nav{gap:0;justify-content:space-between}nav a{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -113,9 +126,11 @@ nav{justify-content:flex-start;gap:0 18px}
 <p>The result is a booklet with the projects residents asked for, led by a pedestrian crossing to connect the forest with its neighbourhoods.</p>
 <p><b>My role:</b> I co-designed and delivered the workshops and walks, made the visual material, and helped prepare, run and document the sessions.</p></div>
 <div class="pics">
-<figure class="w6"><button><img src="img/salitre-map.jpg" alt="Illustrated map in Spanish of the walk along the forest with four stops"></button><figcaption>Map of the urban walk<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w3 r2"><button><img src="img/salitre-forest.jpg" alt="Residents sitting in a circle under trees during a workshop"></button><figcaption>Session in the forest<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w3 r2"><button><img src="img/salitre-booklet.jpg" alt="Cover of the Brazo Salitre recommendations booklet"></button><figcaption>Booklet of recommendations<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w6"><button><img src="img/salitre-triptych.jpg" alt="Two open triptychs on a dark surface, with the project’s cover, an aerial photo, the walk’s route and the workshop programme"></button><figcaption>Triptych for the workshops and urban walk<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<div class="w6 duo" style="--r:1429fr 1204fr 811fr">
+<figure><button><img src="img/salitre-map.jpg" alt="Illustrated map in Spanish of the walk along the forest with four stops"></button><figcaption>Map of the urban walk<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure><button><img src="img/salitre-booklet.jpg" alt="Cover of the Brazo Salitre recommendations booklet"></button><figcaption>Booklet of recommendations<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure><button><img src="img/salitre-forest.jpg" alt="Residents sitting in a circle under trees during a workshop"></button><figcaption>Session in the forest<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
 </div></div></section>
 <section class="proj " id="southeast"><div class="in">
 <p class="tag"><b>2022–23</b><span>Professional practice</span></p>
@@ -124,13 +139,13 @@ nav{justify-content:flex-start;gap:0 18px}
 <p><b>My role:</b> project concepts, geodatabase, co-creation workshops, six community tables that I led, and the plans and images of the technical document.</p></div>
 <div class="pics">
 <figure class="w6"><button><img src="img/decree-estrella-axon.jpg" alt="Axonometric drawing of a creek park between city blocks, with new public facilities and street types" loading="lazy"></button><figcaption>Zanjón de la Estrella: a new park and public facilities along the creek<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w6"><button><img src="img/decree-estrella-section.jpg" alt="Section across the creek with a new building on the left and trees on both banks" loading="lazy"></button><figcaption>Section across the Zanjón de la Estrella<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w6"><button><img src="img/decree-cortijo-section.jpg" alt="Long section of a hillside creek with two new buildings and the city behind" loading="lazy"></button><figcaption>Section across the Zanjón El Cortijo<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<div class="w6 duo" style="--a:1340fr;--b:1187fr">
-<figure class=""><button><img src="img/decree-cortijo-axon.jpg" alt="Axonometric drawing of a large park with sports facilities, water tanks and a creek" loading="lazy"></button><figcaption>Sierra Morena water tanks: a metropolitan park for sport<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class=""><button><img src="img/decree-tunjuelito-axon.jpg" alt="Axonometric drawing of a neighbourhood with a small square, a market and calmed streets" loading="lazy"></button><figcaption>Tunjuelito: a new square beside the market<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
-<figure class="w6"><button><img src="img/decree-tunjuelito-section.jpg" alt="Long section of a street with the renewed market, brick buildings, a square and a playground" loading="lazy"></button><figcaption>Section of the market and square in Tunjuelito<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-</div></div></section>
+</div>
+<figure class="full"><button><img src="img/decree-estrella-section.jpg" alt="Section across the creek with a new building on the left and trees on both banks" loading="lazy"></button><figcaption>Section across the Zanjón de la Estrella<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<div class="strip full"><button class="ar" aria-label="Previous images" disabled>‹</button><div class="track" tabindex="0" role="group" aria-label="More images, scroll sideways">
+<figure style="width:460px"><button><img src="img/decree-cortijo-section.jpg" alt="Long section of a hillside creek with two new buildings and the city behind"></button><figcaption>Section across the Zanjón El Cortijo<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:278px"><button><img src="img/decree-cortijo-axon.jpg" alt="Axonometric drawing of a large park with sports facilities, water tanks and a creek"></button><figcaption>Sierra Morena water tanks: a metropolitan park for sport<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:264px"><button><img src="img/decree-tunjuelito-axon.jpg" alt="Axonometric drawing of a neighbourhood with a small square, a market and calmed streets"></button><figcaption>Tunjuelito: a new square beside the market<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:460px"><button><img src="img/decree-tunjuelito-section.jpg" alt="Long section of a street with the renewed market, brick buildings, a square and a playground"></button><figcaption>Section of the market and square in Tunjuelito<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div><button class="ar" aria-label="Next images">›</button></div></div></section>
 <section class="proj " id="dctib"><div class="in">
 <p class="tag"><b>2022</b><span>Professional practice</span></p>
 <div class="txt"><h2>Science, Technology and Innovation District</h2><p class="meta">Master plan and building, private competition, Bogotá<br>Bermúdez Arquitectos and OMA</p>
@@ -138,19 +153,17 @@ nav{justify-content:flex-start;gap:0 18px}
 <p><b>My role:</b> concept and development of the urban and landscape proposal, as a member of the design and drawing team.</p></div>
 <div class="pics">
 <figure class="w6"><button><img src="img/dctib-aerial.jpg" alt="Aerial render of the district master plan" loading="lazy"></button><figcaption>The master plan in the city<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<div class="w6 duo" style="--a:1447fr;--b:1778fr">
-<figure class=""><button><img src="img/dctib-plan.jpg" alt="Master plan drawing with streets, green areas and land uses" loading="lazy"></button><figcaption>Master plan<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class=""><button><img src="img/dctib-building.jpg" alt="Aerial render of the proposed towers beside a tree-lined park" loading="lazy"></button><figcaption>The building and its plazas<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
-<div class="w6 duo" style="--a:1243fr;--b:611fr">
-<figure class=""><button><img src="img/dctib-uses.jpg" alt="Drawing of the district with coloured land uses linked by dashed lines" loading="lazy"></button><figcaption>Links between existing activities and the district<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class=""><button><img src="img/dctib-layers.jpg" alt="Three stacked layers of the master plan in purple, orange and green" loading="lazy"></button><figcaption>Approaches of the master plan<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
-<figure class="w6"><button><img src="img/dctib-street.jpg" alt="Street-level render of the timber-coloured towers behind trees and people" loading="lazy"></button><figcaption>The district from the street<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<div class="w6 duo" style="--a:1026fr;--b:1250fr">
-<figure class=""><button><img src="img/dctib-passage.jpg" alt="Render of a planted passage between two timber-coloured buildings joined by a bridge" loading="lazy"></button><figcaption>Passage between the buildings<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class=""><button><img src="img/dctib-ground.jpg" alt="Ground-floor plan of the triangular block with trees and surrounding streets" loading="lazy"></button><figcaption>Urban plan of the building<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
-<div class="w6 duo" style="--a:2726fr;--b:2240fr">
-<figure class=""><button><img src="img/dctib-components.jpg" alt="Three diagrams of the triangular block showing connections, green areas and planted plazas" loading="lazy"></button><figcaption>Urban components of the building<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class=""><button><img src="img/dctib-planting.jpg" alt="Section showing the proposed tree species with Spanish and botanical names" loading="lazy"></button><figcaption>Planting section<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
+<div class="w6 duo" style="--r:1447fr 1778fr">
+<figure><button><img src="img/dctib-plan.jpg" alt="Master plan drawing with streets, green areas and land uses" loading="lazy"></button><figcaption>Master plan<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure><button><img src="img/dctib-building.jpg" alt="Aerial render of the proposed towers beside a tree-lined park" loading="lazy"></button><figcaption>The building and its plazas<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
+<div class="strip w6"><button class="ar" aria-label="Previous images" disabled>‹</button><div class="track" tabindex="0" role="group" aria-label="More images, scroll sideways">
+<figure style="width:273px"><button><img src="img/dctib-uses.jpg" alt="Drawing of the district with coloured land uses linked by dashed lines"></button><figcaption>Links between existing activities and the district<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:134px"><button><img src="img/dctib-layers.jpg" alt="Three stacked layers of the master plan in purple, orange and green"></button><figcaption>Approaches of the master plan<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:460px"><button><img src="img/dctib-street.jpg" alt="Street-level render of the timber-coloured towers behind trees and people"></button><figcaption>The district from the street<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:226px"><button><img src="img/dctib-passage.jpg" alt="Render of a planted passage between two timber-coloured buildings joined by a bridge"></button><figcaption>Passage between the buildings<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:275px"><button><img src="img/dctib-ground.jpg" alt="Ground-floor plan of the triangular block with trees and surrounding streets"></button><figcaption>Urban plan of the building<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:460px"><button><img src="img/dctib-components.jpg" alt="Three diagrams of the triangular block showing connections, green areas and planted plazas"></button><figcaption>Urban components of the building<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:460px"><button><img src="img/dctib-planting.jpg" alt="Section showing the proposed tree species with Spanish and botanical names"></button><figcaption>Planting section<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div><button class="ar" aria-label="Next images">›</button></div>
 </div></div></section>
 <section class="proj " id="wetland"><div class="in">
 <p class="tag"><b>2018</b><span>Individual bachelor’s thesis</span></p>
@@ -160,13 +173,14 @@ nav{justify-content:flex-start;gap:0 18px}
 <p>The work has three phases, study, hypothesis and project, at four scales: savanna, wetland, neighbourhood and building. Drawn with AutoCAD, Rhinoceros and Adobe Suite.</p></div>
 <div class="pics">
 <figure class="w6"><button><img src="img/wetland-plan.jpg" alt="Axonometric drawing of a neighbourhood around a wetland, with housing blocks, trees, water and a raised walkway" loading="lazy"></button><figcaption>Proposal for the wetland edge<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w2 round"><button><img src="img/wetland-axis.jpg" alt="View of a path between trees" loading="lazy"></button><figcaption>Ecological axis for walking, cycling and the tram<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w2 round"><button><img src="img/wetland-link.jpg" alt="View from above of a winding path through gardens between buildings" loading="lazy"></button><figcaption>Link between the proposed tram stops<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w2 round"><button><img src="img/wetland-greenhouse.jpg" alt="View of greenhouses with plants on a raised structure" loading="lazy"></button><figcaption>Greenhouses and gardening centres on the transport axis<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
 <figure class="w3 fit"><button><img src="img/wetland-ecotone.jpg" alt="Diagram of a hard edge between wetland and city becoming a gradual transition" loading="lazy"></button><figcaption>The ecotone concept<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
 <figure class="w3 fit"><button><img src="img/wetland-history.jpg" alt="Two circular maps comparing hills and wetlands in Bogotá in 1650 BC and 2015" loading="lazy"></button><figcaption>Bogotá in 1650 BC and in 2015<sup><a href="#credits" aria-label="See image credits">*</a></sup><small>Data: elespectador.com, 2016</small></figcaption></figure>
-<figure class="w3"><button><img src="img/wetland-metropolitan.jpg" alt="Ten maps of housing, industry, urban pressure, ecological structure and transport around Bogotá" loading="lazy"></button><figcaption>Study at metropolitan scale: housing, industry, urban pressure, ecological structure and transport<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w3"><button><img src="img/wetland-zone.jpg" alt="Six layered maps of the area around the wetland with short notes in Spanish" loading="lazy"></button><figcaption>Study at local scale: weaknesses and strengths of the area<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<div class="strip w6"><button class="ar" aria-label="Previous images" disabled>‹</button><div class="track" tabindex="0" role="group" aria-label="More images, scroll sideways">
+<figure style="width:220px"><button><img src="img/wetland-axis.jpg" alt="View of a path between trees"></button><figcaption>Ecological axis for walking, cycling and the tram<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:220px"><button><img src="img/wetland-link.jpg" alt="View from above of a winding path through gardens between buildings"></button><figcaption>Link between the proposed tram stops<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:221px"><button><img src="img/wetland-greenhouse.jpg" alt="View of greenhouses with plants on a raised structure"></button><figcaption>Greenhouses and gardening centres on the transport axis<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:121px"><button><img src="img/wetland-metropolitan.jpg" alt="Ten maps of housing, industry, urban pressure, ecological structure and transport around Bogotá"></button><figcaption>Study at metropolitan scale: housing, industry, urban pressure, ecological structure and transport<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure style="width:130px"><button><img src="img/wetland-zone.jpg" alt="Six layered maps of the area around the wetland with short notes in Spanish"></button><figcaption>Study at local scale: weaknesses and strengths of the area<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div><button class="ar" aria-label="Next images">›</button></div>
 </div></div></section>
 <section class="exp" id="experience"><div class="in">
 <h2>Experience</h2>
@@ -185,9 +199,7 @@ nav{justify-content:flex-start;gap:0 18px}
 <div class="job"><span>Since Oct 2025</span><h3>MSc Urban Management</h3><p><b>Technische Universität Berlin.</b> DAAD scholarship. Master’s thesis in progress on land-use planning, electricity planning and data centres around Bogotá.</p></div>
 <div class="job"><span>Feb 2013–Jun 2019</span><h3>Bachelor of Architecture</h3><p><b>National University of Colombia, Bogotá.</b> Grade average 4.4 out of 5. Individual thesis: <a href="#wetland">Wetland and Housing</a>, an urban plan for the Juan Amarillo wetland.</p></div>
 <div class="job"><span>Sep 2016–Jul 2017</span><h3>Exchange year in architecture</h3><p><b>ENSA Paris La Villette, Paris.</b> Research fellowship, with fieldwork alongside government actors and Indigenous and Mennonite communities in Filadelfia, Paraguay.</p></div>
-<div class="job"><span>Aug 2020–Jan 2021</span><h3>Landscape Leadership</h3><p><b>WageningenX.</b> Certified online course.</p></div>
-<div class="job"><span>Apr–Sep 2020</span><h3>Landscape Ecology</h3><p><b>ETHX.</b> Certified online course.</p></div>
-<div class="job"><span>Feb–Apr 2020</span><h3>Rethink the City</h3><p><b>DelftX.</b> Certified online course on new approaches to global and local urban challenges.</p></div>
+<p class="mini"><b>Online courses:</b> Landscape Leadership, WageningenX (2021); Landscape Ecology, ETHX (2020); Rethink the City, DelftX (2020)</p>
 <div class="facts">
 <div><h3>Languages</h3><p>Spanish, native</p><p>English C1, French B2, German A2</p></div>
 <div><h3>Software</h3><p>AutoCAD, Rhinoceros, Revit, SketchUp, InDesign, Illustrator, Photoshop, Lightroom, ArcGIS, QGIS, Excel, Word, PowerPoint, Microsoft Project, ClickUp</p></div>
@@ -220,6 +232,13 @@ nav{justify-content:flex-start;gap:0 18px}
     full.src = i.src; full.alt = i.alt; cap.textContent = f.textContent;
     view.showModal();
   });
+  for (const st of document.querySelectorAll('.strip')) {
+    const t = st.querySelector('.track'), [a, b] = st.querySelectorAll('.ar');
+    const go = d => t.scrollBy({left: d * t.clientWidth * .8, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'});
+    const upd = () => { a.disabled = t.scrollLeft < 4; b.disabled = t.scrollLeft + t.clientWidth > t.scrollWidth - 4; };
+    a.onclick = () => go(-1); b.onclick = () => go(1);
+    t.addEventListener('scroll', upd, {passive: true}); new ResizeObserver(upd).observe(t); upd();
+  }
   view.addEventListener('click', e => { if (e.target === view) view.close(); });
 }
 </script>
