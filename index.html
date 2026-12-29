@@ -5,217 +5,175 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Natalia Acosta Bello portfolio</title>
-<meta name="description" content="Portfolio of Natalia Acosta Bello, architect and urban planner: participation, landscape and urban design projects in Bogotá.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=DM+Sans:wght@400;500;700&family=Gloock&display=swap">
+<meta name="description" content="Portfolio of Natalia Acosta Bello, urban designer and planner trained as an architect: master plans, public space, landscape and participation in Bogotá.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Gloock&display=swap">
 <style>
-:root{color-scheme:light;--cream:#efe6d8;--card:#f8f2e8;--ink:#25342c;--soft:#5b6258;--green:#26392f;--terra:#b8472a;--olive:#70745a;--lilac:#c5b8d6;--gold:#e0ab45;--rose:#d9826b}
+:root{color-scheme:light;--peach:#fccd93;--terra:#b8472a;--green:#26392f;--gold:#e0ab45;--ink:#25302b;--soft:#5c645f;--line:#e4e2dd}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.55 "DM Sans",Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "DM Sans",Arial,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%}
 a{color:inherit;text-underline-offset:4px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
 h1,h2,h3,p,ul,figure{margin:0}
-h1,h2{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance}
-h1{font-size:clamp(42px,5.3vw,76px)}
-h2{font-size:clamp(30px,3.1vw,42px)}
+h1,h2{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(42px,5.6vw,80px);line-height:1.02}
+h2{font-size:clamp(28px,2.7vw,38px)}
 h3{font-size:18px;line-height:1.3}
 .in{max-width:1280px;margin:auto;padding-inline:max(16px,4vw)}
-.wave{display:block;width:92px;height:10px;margin:16px 0 18px;color:var(--terra)}
-
-.hero{position:relative;overflow:hidden}
-.hero .art img{width:100%;height:auto}
-.hero .txt{position:absolute;inset:0}
-nav{display:flex;flex-wrap:wrap;gap:0 26px;align-items:center;padding-block:14px}
+.hero{position:relative;isolation:isolate;background:var(--terra);color:#fff;overflow:hidden}
+.hero .ph{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 52%;filter:saturate(.6) sepia(.22)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#b8472a 0,#b8472af5 18%,#b8472ae0 36%,#b8472ab3 52%,#b8472a73 70%,#b8472a40 88%,#b8472a33)}
+.hero::after{content:"";position:absolute;inset:auto 0 -1px;height:clamp(84px,8.6vw,150px);background:url(img/torn-edge.webp) 50% 100%/auto 100% repeat-x}
+.hero .in{display:flex;flex-direction:column;min-height:clamp(560px,88vh,820px);padding-bottom:clamp(120px,12vw,190px)}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;padding-block:14px;justify-content:flex-end}
 nav a{text-decoration:none;font-weight:500;padding:10px 0}
 nav a:hover{text-decoration:underline}
-nav .me{font-family:Gloock,Georgia,serif;font-size:21px;margin-right:auto}
-.say{max-width:44%;margin-top:clamp(20px,4.4vw,76px)}
-.say p{margin-top:16px;max-width:25em}
-.pill{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:12px 24px;border-radius:99px;margin-top:22px}
-.pill:hover{background:var(--terra)}
-.hand{position:absolute;right:5%;top:12.5%;font:500 clamp(24px,2.5vw,36px)/1 Caveat,cursive;transform:rotate(-7deg);color:var(--green)}
-
-.strip{background:var(--lilac)}
-.strip ul{list-style:none;padding-block:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 24px}
-.strip li{display:flex;align-items:center;gap:14px;font-weight:500;line-height:1.25}
-.strip svg{flex:none;width:38px;height:38px;fill:none;stroke:var(--green);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-
-.row{padding-block:clamp(48px,6.5vw,92px)}
-.row .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);gap:32px 48px;align-items:start}
-.about p+p{margin-top:12px}
-.meta{font-size:15px;color:var(--soft);margin-bottom:10px}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{background:var(--card);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.card button{all:unset;cursor:zoom-in;display:block;width:100%;position:relative}
-.card button:focus-visible{outline:3px solid var(--terra);outline-offset:-3px}
-.card .pic{display:block;aspect-ratio:4/5;background:var(--c,var(--green))}
-.card .pic img{width:100%;height:100%;object-fit:cover}
-.card .fit{padding:14px;display:grid;place-items:center}
-.card .fit{overflow:hidden}
-.card .fit img{position:absolute;left:14px;top:14px;width:calc(100% - 28px);height:calc(100% - 28px);object-fit:contain}
-.long{grid-column:1/-1}
-.card.long .pic{aspect-ratio:var(--a)}
-.card i{position:absolute;right:14px;bottom:-20px;width:40px;height:40px;border-radius:50%;background:var(--lilac)}
-.card i::before,.card i::after{content:"";position:absolute;left:13px;top:19px;width:14px;height:2px;background:var(--green)}
-.card i::after{transform:rotate(90deg)}
-.card button:hover i{background:var(--gold)}
-.card figcaption{padding:26px 16px 18px;font-weight:700;line-height:1.3}
-.card small{display:block;font-weight:400;font-size:13px;color:var(--soft);margin-top:6px}
-
-.band{display:grid;grid-template-columns:minmax(0,4.4fr) minmax(0,5fr) minmax(0,3.2fr);background:var(--bg)}
-.band .say2{position:relative;z-index:1;color:#fff;background:var(--c);padding:clamp(36px,4.6vw,68px) 0 clamp(36px,4.6vw,68px) calc(max(0px,(100vw - 1280px)/2) + max(16px,4vw));padding-right:18px}
-.band .say2::after{content:"";position:absolute;top:0;bottom:0;left:calc(100% - 1px);width:64px;background:var(--c);clip-path:path("M0 0H20C64 130 58 210 30 330S0 520 34 700S60 900 10 1100V1400H0Z")}
-.band .say2 p+p{margin-top:12px}
-.band .say2 .meta{color:#fff}
-.band .say2 .wave{color:var(--gold)}
-.band .mid{position:relative;min-height:420px;background:var(--m,#fff)}
-.band .mid button{all:unset;cursor:zoom-in;position:absolute;inset:0}
-.band .mid img{width:100%;height:100%;object-fit:cover}
-.band .side{background:var(--s);padding:clamp(32px,3.6vw,52px) max(16px,3vw);display:flex;flex-direction:column;justify-content:center;gap:12px}
-.badge{width:150px;height:150px;align-self:center;margin-bottom:10px}
-.badge text{font:700 12.6px "DM Sans",Arial,sans-serif;letter-spacing:.06em;fill:var(--green)}
-.side a{font-weight:700;font-size:15px;overflow-wrap:anywhere;padding-block:6px}
-
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.pair .card{aspect-ratio:auto}
-.pair .pic{aspect-ratio:16/10}
-.info{border-radius:22px;padding:24px 22px;background:var(--c);color:var(--t,var(--ink))}
-.info ul{list-style:none;padding:0;margin-top:12px;font-size:16px;line-height:1.4}
-.info li+li{margin-top:12px}
-.info li span{display:block;font-size:14px}
-footer{padding-block:26px;font-size:14px;color:var(--soft)}
-dialog{border:0;padding:0;background:var(--card);border-radius:18px;max-width:96vw;max-height:94vh;overflow:auto}
-dialog::backdrop{background:#1b2a22e0}
-dialog img{max-height:80vh;width:auto;margin:auto}
-dialog form{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 14px;font-size:15px}
-dialog button{font:inherit;font-weight:700;border:0;border-radius:99px;background:var(--green);color:#fff;min-height:44px;padding:0 20px;cursor:pointer}
-@media(max-width:1000px){
-.row .in{grid-template-columns:minmax(0,1fr)}
-.band{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.band .side{grid-column:1/-1}
-.band .side:has(.badge){display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:28px;align-items:center}
-.band .badge{grid-row:1/span 3;margin:0}
-.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
+.hero h1{margin-top:auto;max-width:8.6em}
+.hero .d{text-wrap:pretty;margin-top:20px;max-width:33em}
+.go{align-self:flex-start;background:var(--peach);color:var(--ink);text-decoration:none;font-weight:700;padding:12px 24px;margin-top:26px}
+.go:hover{background:#fff}
+.hero small{position:absolute;right:max(16px,4vw);bottom:clamp(92px,9.4vw,164px);font-size:13px;background:#8f3520cc;padding:3px 9px}
+.idx .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px;padding-block:28px 12px}
+.idx a{text-decoration:none;border-left:3px solid var(--peach);padding:2px 0 2px 14px;line-height:1.35;font-weight:500}
+.idx a:hover{border-color:var(--terra)}
+.idx span{display:block;font-size:14px;font-weight:400;color:var(--soft)}
+.proj{padding-block:clamp(52px,6.4vw,92px)}
+.proj .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);gap:22px 52px;align-items:start}
+.tag{grid-column:1/-1;font-size:15px;display:flex;border-top:1px solid var(--line);padding-top:16px;line-height:1.2}
+.tag b{padding-right:12px;border-right:3px solid var(--peach)}
+.tag span{padding-left:12px;color:var(--soft)}
+.txt p{margin-top:12px}
+.txt .meta{font-size:15px;color:var(--soft);margin-block:12px 20px}
+.pics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 18px}
+.w6{grid-column:span 6}.w3{grid-column:span 3}.w2{grid-column:span 2}
+.pics button{all:unset;display:block;width:100%;cursor:zoom-in}
+.pics button:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.pics img{width:100%;height:auto}
+.sq img{aspect-ratio:1;object-fit:cover}.r2 img{aspect-ratio:4/3;object-fit:cover}
+.fit img{aspect-ratio:4/3;object-fit:contain}
+#wetland .fit img{aspect-ratio:2}
+figcaption{font-size:15px;line-height:1.35;margin-top:8px}
+figcaption small{display:block;font-size:13px;color:var(--soft)}
+.exp{padding-block:clamp(52px,6.4vw,92px)}
+.exp h2{margin-bottom:24px}
+.job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,6fr);gap:4px 32px;padding:16px 0;border-top:1px solid var(--line)}
+.job span{color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:44px}
+.facts h3{border-left:3px solid var(--gold);padding-left:12px}
+.facts p{margin-top:8px;font-size:16px}
+.res{background:var(--peach);padding-block:clamp(52px,6.4vw,92px)}
+.res .big{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px 56px;margin-bottom:44px}
+.res .big p{margin-top:16px}
+.res ul{list-style:none;padding:0;align-self:end}
+.res li{display:flex;align-items:baseline;gap:14px;padding:10px 0;border-top:1px solid #25302b40}
+.res li b{font:400 38px/1 Gloock,Georgia,serif;color:var(--terra);min-width:1.9em}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+.more p{margin-top:8px;font-size:16px}
+.end{background:var(--green);color:#fff;padding-block:clamp(44px,5.4vw,76px)}
+.end p{margin-top:14px;max-width:38em}
+.end .links{display:flex;flex-wrap:wrap;gap:4px 28px;font-weight:700}
+.end .links a{padding:10px 0;overflow-wrap:anywhere}
+footer{padding-block:24px;font-size:14px;color:var(--soft)}
+dialog{border:0;padding:0;background:#fff;max-width:96vw;max-height:94vh;overflow:auto}
+dialog::backdrop{background:#1b2a22e6}
+dialog img{max-height:82vh;width:auto;margin:auto}
+dialog form{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 14px;font-size:15px}
+dialog button{font:inherit;font-weight:700;border:0;background:var(--green);color:#fff;min-height:44px;padding:0 20px;cursor:pointer}
 @media(max-width:900px){
-.hero .txt{position:static}
-.say{max-width:none;margin-top:18px}
-.hero .art{margin-top:-24px}
-.hand{display:none}
-nav .me{width:100%}
-nav{gap:0 18px}
-nav a{font-size:16px}
+.proj .in,.res .big,.job,.more,.facts{grid-template-columns:minmax(0,1fr)}
+.idx .in{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero::before{background:linear-gradient(#b8472a8c,#b8472ae6 45%,#b8472ae6 80%,#b8472a80)}
+nav{justify-content:flex-start;gap:0 18px}
+.hero small{bottom:92px}
 }
-@media(max-width:640px){
-.cards,.pair{grid-template-columns:minmax(0,1fr)}
-.cards .pic{aspect-ratio:4/3.4}
-.card.long .pic{aspect-ratio:2}
-.band{grid-template-columns:minmax(0,1fr)}
-.band .say2{padding-right:max(16px,4vw)}
-.band .say2::after{display:none}
-.band .mid{min-height:300px}
-.badge{width:120px;height:120px}
-}
+@media(max-width:560px){.w3,.w2{grid-column:span 6}.sq img{aspect-ratio:4/3}nav a{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="w" viewBox="0 0 92 10"><path d="M1 5q7.5-7 15 0t15 0 15 0 15 0 15 0 15 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol></svg>
-<header class="hero" id="top">
-<div class="txt"><div class="in">
-<nav><a class="me" href="#top">Natalia Acosta Bello</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
-<div class="say">
+<header class="hero" id="top"><img class="ph" src="img/bogota-aerial.jpg" alt="Aerial view of Bogotá with the hills behind">
+<div class="in"><nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#contact">Contact</a></nav>
 <h1>Natalia Carolina Acosta Bello</h1>
-<p>Architect and urban planner. I design with communities, landscape and water, and turn city plans into drawings, maps and booklets people can use.</p>
-<a class="pill" href="#projects">See the projects</a>
-</div></div>
-<p class="hand">From Bogotá<br>to Berlin</p></div>
-<picture class="art"><source media="(max-width:900px)" srcset="img/collage-tall.jpg" width="900" height="900"><img src="img/collage-wide.jpg" width="2000" height="1240" alt="Paper collage: a terracotta sun over torn paper hills, an aerial photo of Bogotá and a cut-out drawing of a wetland neighbourhood"></picture>
-</header>
-
-<div class="strip"><ul class="in">
-<li><svg viewBox="0 0 38 38"><circle cx="13" cy="12" r="5"/><circle cx="26" cy="14" r="4"/><path d="M4 31c0-7 4-11 9-11s9 4 9 11M25 22c5 0 8 3 9 9"/></svg>Community participation</li>
-<li><svg viewBox="0 0 38 38"><path d="M19 34V17M19 24c-9 0-12-5-12-13 8 0 12 5 12 13ZM19 19c0-8 4-12 12-13 0 9-4 13-12 13Z"/></svg>Landscape and water</li>
-<li><svg viewBox="0 0 38 38"><path d="M4 33h30M7 33V15l8-5v23M15 33V6h9v27M24 33V17h7v16M19 12h1M19 18h1M19 24h1"/></svg>Urban design</li>
-<li><svg viewBox="0 0 38 38"><path d="M4 9l10-4 10 4 10-4v24l-10 4-10-4-10 4ZM14 5v24M24 9v24"/></svg>Maps and visual material</li>
-</ul></div>
-
+<p class="d">Urban designer and planner, trained as an architect. I design public space, landscape and neighbourhoods with the people who live in them, and turn city plans into drawings, maps and booklets people can use.</p>
+<a class="go" href="#projects">See the projects</a></div>
+<small>Bogotá. Photo: Natalia Acosta Bello</small></header>
 <main>
-<section class="row" id="projects"><div class="in">
-<div class="about"><h2>Brazo Salitre Urban Forest</h2><svg class="wave" aria-hidden="true"><use href="#w"/></svg>
-<p class="meta">Bogotá, 2025. District Planning Secretariat</p>
+<div class="idx" id="projects"><div class="in"><a href="#dctib"><span>2022</span>Science, Technology and Innovation District</a><a href="#wetland"><span>2018</span>Wetland and Housing</a><a href="#southeast"><span>2022–23</span>Southeast Sector, Decree 524</a><a href="#salitre"><span>2025</span>Brazo Salitre Urban Forest</a></div></div>
+<section class="proj " id="dctib"><div class="in">
+<p class="tag"><b>2022</b><span>Professional practice</span></p>
+<div class="txt"><h2>Science, Technology and Innovation District</h2><p class="meta">Master plan and building, private competition, Bogotá<br>Bermúdez Arquitectos and OMA</p>
+<p>A green ring, a linear park over a buried avenue and four plazas open the district to the city, planted with native species.</p>
+<p><b>My role:</b> member of the design and drawing team, working on the urban and landscape proposal.</p></div>
+<div class="pics">
+<figure class="w6 r1"><button><img src="img/dctib-street.jpg" alt="Street-level render of the timber-coloured towers behind trees and people"></button><figcaption>The district from the street<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
+<figure class="w2 sq"><button><img src="img/dctib-plan.jpg" alt="Master plan drawing with streets, green areas and land uses"></button><figcaption>Master plan<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
+<figure class="w2 sq"><button><img src="img/dctib-building.jpg" alt="Aerial render of the proposed towers beside a tree-lined park"></button><figcaption>Building and plazas<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
+<figure class="w2 sq"><button><img src="img/dctib-passage.jpg" alt="Render of a planted passage between two timber-coloured buildings joined by a bridge"></button><figcaption>Passage between the buildings<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
+</div></div></section>
+<section class="proj " id="wetland"><div class="in">
+<p class="tag"><b>2018</b><span>Individual bachelor’s thesis</span></p>
+<div class="txt"><h2>Wetland and Housing</h2><p class="meta">Urban design, Juan Amarillo wetland, Bogotá<br>National University of Colombia</p>
+<p>Juan Amarillo is the largest wetland in Bogotá, yet the housing around it turns its back on the water.</p>
+<p>My plan borrows the idea of the ecotone, the transition zone between two ecosystems, and turns a hard edge into a gradual change: water, reserve, public facilities, green corridors, neighbourhood.</p>
+<p>Drawn at four scales, from the savanna to the building, with AutoCAD, Rhinoceros and Adobe Suite.</p></div>
+<div class="pics">
+<figure class="w6"><button><img src="img/wetland-plan.jpg" alt="Axonometric drawing of a neighbourhood around a wetland, with housing blocks, trees, water and a raised walkway"></button><figcaption>Proposal for the wetland edge<small>Natalia Acosta Bello</small></figcaption></figure>
+<figure class="w3 fit"><button><img src="img/wetland-ecotone.jpg" alt="Diagram of a hard edge between wetland and city becoming a gradual transition"></button><figcaption>The ecotone concept<small>Natalia Acosta Bello</small></figcaption></figure>
+<figure class="w3 fit"><button><img src="img/wetland-history.jpg" alt="Two circular maps comparing hills and wetlands in Bogotá in 1650 BC and 2015"></button><figcaption>Bogotá in 1650 BC and in 2015<small>Natalia Acosta Bello. Data: elespectador.com, 2016</small></figcaption></figure>
+</div></div></section>
+<section class="proj " id="southeast"><div class="in">
+<p class="tag"><b>2022–23</b><span>Professional practice</span></p>
+<div class="txt"><h2>Southeast Sector, Decree 524 of 2023</h2><p class="meta">Local planning units, Bogotá<br>District Planning Secretariat</p>
+<p>Workshops with hundreds of participants helped define 32 neighbourhood projects for one of the city’s most underserved areas: parks, facilities and streets within a 30-minute city.</p>
+<p><b>My role:</b> project concepts, geodatabase, co-creation workshops, six community tables that I led, and the plans and images of the technical document.</p></div>
+<div class="pics">
+<figure class="w6"><button><img src="img/southeast-section.jpg" alt="Collage section of a neighbourhood square with trees, a playground, people and brick buildings"></button><figcaption>Section of the square in Tunjuelito<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
+<figure class="w3 fit"><button><img src="img/decree-axon.jpg" alt="Axonometric drawing of a creek park between city blocks with new public facilities"></button><figcaption>A park along the Zanjón de la Estrella creek<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
+<figure class="w3 r2"><button><img src="img/decree-map.jpg" alt="Printed map of the southeast sector with routes and notes drawn by hand"></button><figcaption>Working map, marked up by hand<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
+</div></div></section>
+<section class="proj " id="salitre"><div class="in">
+<p class="tag"><b>2025</b><span>Professional practice</span></p>
+<div class="txt"><h2>Brazo Salitre Urban Forest</h2><p class="meta">Participation and visual material, Bogotá<br>District Planning Secretariat</p>
 <p>In 2021 a new urban forest appeared on Bogotá’s land-use plan. In 2025 our team took it to the people who live around it, in five workshops of about 50 people each and two urban walks.</p>
 <p>The result is a booklet with the projects residents asked for, led by a pedestrian crossing to connect the forest with its neighbourhoods.</p>
 <p><b>My role:</b> I co-designed and delivered the workshops and walks, made the visual material, and helped prepare, run and document the sessions.</p></div>
-<div class="cards">
-<figure class="card"><button><span class="pic"><img src="img/salitre-forest.jpg" alt="Residents sitting in a circle under trees during a workshop"></span><i></i></button><figcaption>Session in the forest<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
-<figure class="card" style="--c:var(--gold)"><button><span class="pic fit"><img src="img/salitre-map.jpg" alt="Illustrated map in Spanish of the walk along the forest with four stops"></span><i></i></button><figcaption>Map of the urban walk<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
-<figure class="card"><button><span class="pic"><img src="img/salitre-booklet.jpg" alt="Cover of the Brazo Salitre recommendations booklet"></span><i></i></button><figcaption>Booklet of recommendations<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
+<div class="pics">
+<figure class="w6"><button><img src="img/salitre-map.jpg" alt="Illustrated map in Spanish of the walk along the forest with four stops"></button><figcaption>Map of the urban walk<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
+<figure class="w3 r2"><button><img src="img/salitre-forest.jpg" alt="Residents sitting in a circle under trees during a workshop"></button><figcaption>Session in the forest<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
+<figure class="w3 r2"><button><img src="img/salitre-booklet.jpg" alt="Cover of the Brazo Salitre recommendations booklet"></button><figcaption>Booklet of recommendations<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
 </div></div></section>
-
-<section class="band" id="wetland" style="--c:var(--terra);--s:var(--lilac);--bg:#f3f6ec">
-<div class="say2"><h2>Wetland and Housing</h2><svg class="wave" aria-hidden="true"><use href="#w"/></svg>
-<p class="meta">Juan Amarillo wetland, Bogotá, 2018. Individual bachelor’s thesis</p>
-<p>Juan Amarillo is the largest wetland in Bogotá, yet the housing around it turns its back on the water.</p>
-<p>My plan borrows the idea of the ecotone, the transition zone between two ecosystems, and turns a hard edge into a gradual change: water, reserve, public facilities, green corridors, neighbourhood.</p></div>
-<figure class="mid" style="--m:#f3f6ec"><button><img src="img/wetland-plan.jpg" style="mix-blend-mode:multiply;object-position:38% 50%" alt="Axonometric drawing of a neighbourhood around a wetland, with housing blocks, trees, water and a raised walkway"></button><figcaption hidden>Proposal for the Juan Amarillo wetland. Natalia Acosta Bello</figcaption></figure>
-<div class="side"><svg class="badge" viewBox="0 0 150 150" aria-hidden="true"><defs><path id="c" d="M75 75m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs><text><textPath href="#c" textLength="345">Water · Reserve · Corridor · Neighbourhood ·</textPath></text><path d="M75 104V70M75 86c-15 0-21-8-21-22 14 0 21 9 21 22ZM75 76c0-14 7-21 21-23 0 16-7 23-21 23Z" fill="none" stroke="#26392f" stroke-width="2.4" stroke-linejoin="round"/></svg>
-<p>Drawn at four scales, from the savanna to the building, with AutoCAD, Rhinoceros and Adobe Suite.</p></div>
-</section>
-
-<section class="row"><div class="in">
-<div class="about"><h2>From a hard edge to an ecotone</h2><svg class="wave" aria-hidden="true"><use href="#w"/></svg>
-<p>Two drawings from the wetland thesis: how the edge between city and water could change, and how much of Bogotá’s hills and wetlands had already gone by 2015.</p></div>
-<div class="pair">
-<figure class="card" style="--c:#fff"><button><span class="pic fit"><img src="img/wetland-ecotone.jpg" alt="Diagram of a hard edge between wetland and city becoming a gradual transition"></span><i></i></button><figcaption>The ecotone concept<small>Natalia Acosta Bello</small></figcaption></figure>
-<figure class="card" style="--c:#fff"><button><span class="pic fit"><img src="img/wetland-history.jpg" alt="Two circular maps comparing hills and wetlands in Bogotá in 1650 BC and 2015"></span><i></i></button><figcaption>Bogotá in 1650 BC and in 2015<small>Natalia Acosta Bello. Data: elespectador.com, 2016</small></figcaption></figure>
+<section class="exp" id="experience"><div class="in">
+<h2>Experience</h2>
+<div class="job"><span>Feb–Nov 2025, Oct 2022–Dec 2023</span><h3>Urban Planner</h3><p>District Planning Secretariat, Bogotá. Local planning and urban renewal regulation, geospatial analysis and community workshops.</p></div>
+<div class="job"><span>2024</span><h3>Senior Urban Designer</h3><p>Arquitectonica GEO, Miami and Bogotá. Led five public-space projects in Vietnam and the United States, with two international teams in different time zones.</p></div>
+<div class="job"><span>Sep 2021–Sep 2022</span><h3>Urban Designer</h3><p>Bermúdez Arquitectos, Bogotá. Seven projects with nature-based solutions, including public space for universities and housing.</p></div>
+<div class="job"><span>Jan–Sep 2021</span><h3>Landscape Designer</h3><p>Paissá Waterscapes, Granada and Bogotá. Biopools, biofilters and rainwater harvesting in four projects, including the WCS research headquarters in Sucre, Colombia.</p></div>
+<div class="job"><span>2019–2021</span><h3>Architect</h3><p>Design offices in Bogotá</p></div>
+<div class="facts">
+<div><h3>Education</h3><p>MSc Urban Management, TU Berlin, since 2025 (DAAD scholarship)</p><p>Bachelor of Architecture, National University of Colombia, 2019</p><p>Exchange year, ENSA Paris La Villette, 2016–17, with a research fellowship and fieldwork in Paraguay</p></div>
+<div><h3>Languages</h3><p>Spanish, native</p><p>English C1, French B2, German A2</p></div>
+<div><h3>Software</h3><p>AutoCAD, Rhinoceros, Revit, SketchUp, InDesign, Illustrator, Photoshop, Lightroom, ArcGIS, QGIS, Excel, Word, PowerPoint, Microsoft Project, ClickUp</p></div>
+<div><h3>How I work</h3><p>Teamwork in international and interdisciplinary teams, responsibility in managing project timelines, empathy and active listening with communities, initiative, and adaptability across public, private and academic settings</p></div>
+<div><h3>Further training</h3><p>Landscape Leadership, WageningenX, 2021</p><p>Landscape Ecology, ETHX, 2020</p><p>Rethink the City, DelftX, 2020</p></div>
+<div><h3>Volunteering</h3><p>Ecological restoration, Cerros de Bogotá Foundation, 2023</p><p>Rapporteur, Global Landscapes Forum Amazonia, 2021</p><p>Lecturer, Water + City international workshops, 2017 and 2018</p></div>
 </div></div></section>
-
-<section class="row" id="dctib" style="background:#e4dccd"><div class="in">
-<div class="about"><h2>Science, Technology and Innovation District</h2><svg class="wave" aria-hidden="true"><use href="#w"/></svg>
-<p class="meta">Bogotá, 2022. Bermúdez Arquitectos and OMA</p>
-<p>A master plan and building for a private competition. A green ring, a linear park over a buried avenue and four plazas open the district to the city, planted with native species.</p>
-<p><b>My role:</b> member of the design and drawing team, working on the urban and landscape proposal.</p></div>
-<div class="cards">
-<figure class="card"><button><span class="pic"><img src="img/dctib-passage.jpg" alt="Render of a planted passage between two timber-coloured buildings joined by a bridge"></span><i></i></button><figcaption>Passage between the buildings<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
-<figure class="card"><button><span class="pic"><img src="img/dctib-building.jpg" alt="Aerial render of the proposed towers beside a tree-lined park"></span><i></i></button><figcaption>Building and plazas<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
-<figure class="card"><button><span class="pic"><img src="img/dctib-plan.jpg" alt="Master plan drawing with streets, green areas and land uses"></span><i></i></button><figcaption>Master plan<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
-<figure class="card long" style="--a:1158/389"><button><span class="pic"><img src="img/dctib-street.jpg" alt="Street-level render of the timber-coloured towers behind trees and people"></span><i></i></button><figcaption>The district from the street<small>© Bermúdez Arquitectos and OMA</small></figcaption></figure>
+<section class="res" id="research"><div class="in">
+<div class="big"><div><h2>Research: data centres and city planning in Bogotá</h2>
+<p>My master’s thesis, in progress at TU Berlin, asks how the disconnection between land-use planning and electricity planning shapes where data centres locate, and how they connect to the grid around Bogotá.</p>
+<p>It combines an inventory of facilities, interviews, geospatial analysis and a review of planning and energy policy.</p></div>
+<ul><li><b>12</b> interviews held for the thesis</li><li><b>2nd</b> prize, Exploradatos Bogotá, for open-data analysis</li><li><b>5</b> students supervised in Water + City II</li></ul></div>
+<div class="more">
+<div><h3>An idea I proposed: planning research with universities, 2025</h3><p>At the District Planning Secretariat I proposed a collaboration with universities on urban renewal policy. I convinced a master’s programme director at the National University of Colombia and my own director to support it, then led and coordinated the work.</p></div>
+<div><h3>Water + City I and II, National University of Colombia</h3><p>Research on Bogotá’s wetlands (2018–19), then on water-sensitive city policy (2020–21). I wrote the second report, which the university published in book form.</p></div>
+<div><h3>Exploradatos Bogotá, 2023</h3><p>Analysis of public space and trees per person in each locality, to measure progress on SDG target 11.7: access to green and public space for everyone.</p></div>
+<div><h3>Studies at TU Berlin</h3><p>Water and energy impacts of a hyperscale data centre in Wisconsin (group work), Bogotá’s cut-flower region, integration of Venezuelan migrants, and urban food forests.</p></div>
 </div></div></section>
-
-<section class="row" id="southeast"><div class="in">
-<div class="about"><h2>Southeast Sector, Decree 524 of 2023</h2><svg class="wave" aria-hidden="true"><use href="#w"/></svg>
-<p class="meta">Bogotá, 2022–23. District Planning Secretariat</p>
-<p>Workshops with hundreds of participants helped define 32 neighbourhood projects for one of the city’s most underserved areas: parks, facilities and streets within a 30-minute city.</p>
-<p><b>My role:</b> project concepts, geodatabase, co-creation workshops, six community tables that I led, and the plans and images of the technical document.</p></div>
-<div class="pair">
-<figure class="card" style="--c:#fff"><button><span class="pic fit"><img src="img/decree-axon.jpg" alt="Axonometric drawing of a creek park between city blocks with new public facilities"></span><i></i></button><figcaption>A park along the Zanjón de la Estrella creek<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
-<figure class="card"><button><span class="pic"><img src="img/decree-map.jpg" alt="Printed map of the southeast sector with routes and notes drawn by hand"></span><i></i></button><figcaption>Working map, marked up by hand<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
-<figure class="card long" style="--a:985/236"><button><span class="pic"><img src="img/southeast-section.jpg" alt="Collage section of a neighbourhood square with trees, a playground, people and brick buildings"></span><i></i></button><figcaption>Section of the square in Tunjuelito<small>© District Planning Secretariat of Bogotá</small></figcaption></figure>
-</div></div></section>
-
-<section class="row" id="experience" style="background:#e4dccd"><div class="in">
-<div class="about"><h2>Experience</h2><svg class="wave" aria-hidden="true"><use href="#w"/></svg>
-<p>More than six years between design studios, local government and university research.</p>
-<p>I work well in international and interdisciplinary teams, take responsibility for project timelines, and listen to communities with empathy.</p></div>
-<div class="cards">
-<div class="info" style="--c:var(--green);--t:#fff"><h3>Work</h3><ul><li>Urban Planner<span>District Planning Secretariat, Bogotá, Oct 2022–Dec 2023 and Feb–Nov 2025</span></li><li>Senior Urban Designer<span>Arquitectonica GEO, Miami and Bogotá, 2024</span></li><li>Urban Designer<span>Bermúdez Arquitectos, Bogotá, 2021–22</span></li><li>Landscape Designer<span>Paissá Waterscapes, Granada and Bogotá, 2021</span></li><li>Architect<span>Design offices in Bogotá, 2019–21</span></li></ul></div>
-<div class="info" style="--c:var(--gold)"><h3>Education</h3><ul><li>MSc Urban Management<span>TU Berlin, since 2025, DAAD scholarship</span></li><li>Bachelor of Architecture<span>National University of Colombia, 2019</span></li><li>Exchange year<span>ENSA Paris La Villette, 2016–17</span></li><li>Landscape courses<span>Landscape Leadership, WageningenX; Landscape Ecology, ETHX</span></li></ul></div>
-<div class="info" style="--c:#e9b9a6"><h3>Tools and languages</h3><ul><li>Graphics<span>InDesign, Illustrator, Photoshop, Lightroom</span></li><li>Drawing and 3D<span>AutoCAD, Rhinoceros, Revit, SketchUp</span></li><li>Maps<span>ArcGIS, QGIS</span></li><li>Languages<span>Spanish, native. English C1, French B2, German A2</span></li></ul></div>
-</div></div></section>
+<section class="end" id="contact"><div class="in"><h2>Get in touch</h2>
+<p>I am open to new opportunities and collaborations in urban design, planning and architecture. Write to me by email or on LinkedIn. References are available on request.</p>
+<p class="links"><a href="mailto:acosta.bello@campus.tu-berlin.de">acosta.bello@campus.tu-berlin.de</a><a href="https://www.linkedin.com/in/natalia-carolina-acosta-bello-1817b9186/">LinkedIn</a></p></div></section>
 </main>
-
-<section class="band" id="research" style="--c:var(--green);--s:var(--lilac)">
-<div class="say2"><h2>Research</h2><svg class="wave" aria-hidden="true"><use href="#w"/></svg>
-<p>My master’s thesis at TU Berlin asks how land-use and electricity planning shape where data centres locate around Bogotá.</p>
-<p>Before that I led research on water-sensitive cities at the National University of Colombia, published in book form, and won second prize in Exploradatos Bogotá for an analysis of public space and trees.</p></div>
-<figure class="mid"><button><img src="img/bogota-aerial.jpg" alt="Aerial view of Bogotá under a cloudy sky"></button><figcaption hidden>Bogotá. Photo: Natalia Acosta Bello</figcaption></figure>
-<div class="side" id="contact"><h2>Get in touch</h2>
-<p>I am open to new opportunities and collaborations in urban design, landscape, participation and visual communication.</p>
-<p><a href="mailto:acosta.bello@campus.tu-berlin.de">acosta.bello@campus.tu-berlin.de</a><br><a href="https://www.linkedin.com/in/natalia-carolina-acosta-bello-1817b9186/">LinkedIn</a></p></div>
-</section>
-<footer class="in"><p>Image credits: District Planning Secretariat of Bogotá (Brazo Salitre, Southeast Sector); Bermúdez Arquitectos and OMA (Science, Technology and Innovation District); Natalia Acosta Bello (collage photo and drawing, Wetland and Housing).</p></footer>
+<footer class="in"><p>Image credits: District Planning Secretariat of Bogotá (Brazo Salitre, Southeast Sector); Bermúdez Arquitectos and OMA (Science, Technology and Innovation District); Natalia Acosta Bello (header photo, Wetland and Housing).</p></footer>
 <dialog id="view"><form method="dialog"><span id="cap"></span><button>Close</button></form><img id="full" alt=""></dialog>
 <script>
 {
