@@ -24,8 +24,7 @@ h3{font-size:18px;line-height:1.3}
 .hero{position:relative;isolation:isolate;background:var(--terra);color:#fff;overflow:hidden}
 .hero .ph{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 52%;filter:saturate(.6) sepia(.22)}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#b8472a 0,#b8472af5 18%,#b8472ae0 36%,#b8472ab3 52%,#b8472a73 70%,#b8472a40 88%,#b8472a33)}
-.hero::after{content:"";position:absolute;inset:auto 0 -1px;height:clamp(84px,8.6vw,150px);background:url(img/torn-edge.webp) 50% 100%/auto 100% repeat-x}
-.hero .in{display:flex;flex-direction:column;min-height:clamp(560px,88vh,820px);padding-bottom:clamp(120px,12vw,190px)}
+.hero .in{display:flex;flex-direction:column;min-height:clamp(560px,88vh,820px);padding-bottom:clamp(56px,6vw,92px)}
 nav{display:flex;flex-wrap:wrap;gap:0 26px;padding-block:14px;justify-content:flex-end}
 nav a{text-decoration:none;font-weight:500;padding:10px 0}
 nav a:hover{text-decoration:underline}
@@ -33,14 +32,14 @@ nav a:hover{text-decoration:underline}
 .hero .d{text-wrap:pretty;margin-top:20px;max-width:33em}
 .go{align-self:flex-start;background:var(--tint);color:var(--ink);text-decoration:none;font-weight:700;padding:12px 24px;margin-top:26px}
 .go:hover{background:#fff}
-.hero small{position:absolute;right:max(16px,4vw);bottom:clamp(92px,9.4vw,164px);font-size:11px;background:#8f3520cc;padding:2px 7px}
-.idx .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px;padding-block:28px 12px}
+.hero small{position:absolute;right:max(16px,4vw);bottom:16px;font-size:11px;background:#8f3520cc;padding:2px 7px}
+.idx .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px;padding-block:44px 12px}
 .idx a{text-decoration:none;border-left:3px solid var(--peach);padding:2px 0 2px 14px;line-height:1.35;font-weight:500}
 .idx a:hover{border-color:var(--terra)}
 .idx span{display:block;font-size:14px;font-weight:400;color:var(--soft)}
 .proj{padding-block:clamp(52px,6.4vw,92px)}
 .proj .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);gap:22px 52px;align-items:start}
-.tag{grid-column:1/-1;font-size:15px;display:flex;border-top:1px solid var(--line);padding-top:16px;line-height:1.2}
+.tag{grid-column:1/-1;font-size:15px;display:flex;border-top:1px solid var(--line);padding-top:32px;line-height:1.2}
 .tag b{padding-right:12px;border-right:3px solid var(--peach)}
 .tag span{padding-left:12px;color:var(--soft)}
 .txt p{margin-top:12px}
@@ -56,13 +55,17 @@ nav a:hover{text-decoration:underline}
 figcaption{font-size:15px;line-height:1.35;margin-top:8px}
 figcaption small{display:block;font-size:13px;color:var(--soft)}
 .exp{padding-block:clamp(52px,6.4vw,92px)}
-.exp h2{margin-bottom:24px}
+.exp h2{margin-bottom:14px}
+.exp .pro{max-width:49em;margin-bottom:28px;text-wrap:pretty}
 .job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,6fr);gap:4px 32px;padding:16px 0;border-top:1px solid var(--line)}
 .job span{color:var(--soft)}
+.job small{display:block;font-size:13px;color:#737874}
+.job p b{color:var(--terra)}
+.books a{font-weight:700;margin-right:20px;display:inline-block;padding-block:4px}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:44px}
 .facts h3{border-left:3px solid var(--gold);padding-left:12px}
 .facts p{margin-top:8px;font-size:16px}
-.res{background:var(--tint);padding-block:clamp(52px,6.4vw,92px)}
+.res{background:#fcdfb999;padding-block:clamp(52px,6.4vw,92px)}
 .res .big{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px 56px;margin-bottom:44px}
 .res .big p{margin-top:16px}
 .res ul{list-style:none;padding:0;align-self:end}
@@ -86,7 +89,6 @@ figcaption sup{line-height:0}figcaption sup a{text-decoration:none;padding:6px 6
 .idx .in{grid-template-columns:repeat(2,minmax(0,1fr))}
 .hero::before{background:linear-gradient(#b8472a8c,#b8472ae6 45%,#b8472ae6 80%,#b8472a80)}
 nav{justify-content:flex-start;gap:0 18px}
-.hero small{bottom:92px}
 }
 @media(max-width:560px){.w3,.w2{grid-column:span 6}.sq img{aspect-ratio:4/3}nav a{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -105,7 +107,7 @@ nav{justify-content:flex-start;gap:0 18px}
 <p class="tag"><b>2022</b><span>Professional practice</span></p>
 <div class="txt"><h2>Science, Technology and Innovation District</h2><p class="meta">Master plan and building, private competition, Bogotá<br>Bermúdez Arquitectos and OMA</p>
 <p>A green ring, a linear park over a buried avenue and four plazas open the district to the city, planted with native species.</p>
-<p><b>My role:</b> member of the design and drawing team, working on the urban and landscape proposal.</p></div>
+<p><b>My role:</b> concept and development of the urban and landscape proposal, as a member of the design and drawing team.</p></div>
 <div class="pics">
 <figure class="w6 r1"><button><img src="img/dctib-street.jpg" alt="Street-level render of the timber-coloured towers behind trees and people"></button><figcaption>The district from the street<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
 <figure class="w2 sq"><button><img src="img/dctib-plan.jpg" alt="Master plan drawing with streets, green areas and land uses"></button><figcaption>Master plan<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
@@ -146,16 +148,17 @@ nav{justify-content:flex-start;gap:0 18px}
 </div></div></section>
 <section class="exp" id="experience"><div class="in">
 <h2>Experience</h2>
-<div class="job"><span>Feb–Nov 2025</span><h3>Urban Planner</h3><p>District Planning Secretariat, Bogotá. Urban renewal regulation, five workshops and two urban walks for the Brazo Salitre Urban Forest, and a research collaboration with universities.</p></div>
-<div class="job"><span>2024</span><h3>Landscape Architect</h3><p>Arquitectonica GEO, Miami and Bogotá. Led five public-space projects in Vietnam and the United States, with two international teams in different time zones.</p></div>
-<div class="job"><span>Oct 2022–Dec 2023</span><h3>Urban Planner</h3><p>District Planning Secretariat, Bogotá. Decree 524 of 2023 for the southeast sector: 32 neighbourhood projects, geospatial analysis and community workshops.</p></div>
-<div class="job"><span>Sep 2021–Sep 2022</span><h3>Urban Designer</h3><p>Bermúdez Arquitectos, Bogotá. Seven projects with nature-based solutions, including public space for universities and housing.</p></div>
-<div class="job"><span>Jan–Sep 2021</span><h3>Landscape Designer</h3><p>Paissá Waterscapes, Granada and Bogotá. Biopools, biofilters and rainwater harvesting in four projects, including the WCS research headquarters in Sucre, Colombia.</p></div>
-<div class="job"><span>Apr–Jun 2021</span><h3>Architect</h3><p>Burotec, Bogotá. Freelance lead for the design and development of a 3,000 m² office renovation for Primax.</p></div>
-<div class="job"><span>Nov–Dec 2020</span><h3>Architect</h3><p>Urbanittá, Bogotá. Landscape proposal for the Alma Viva metropolitan park competition in Villavicencio, as part of the design team.</p></div>
-<div class="job"><span>May 2020</span><h3>Architect</h3><p>Madak Ingeniería, Bogotá. Part of the team auditing the structuring of initiatives for Colombia’s Territorial Renewal Agency.</p></div>
-<div class="job"><span>Oct 2019–Apr 2020</span><h3>Architect</h3><p>RIR Arquitectos, Bogotá. Design, development and construction of architecture and urban projects, as part of the team.</p></div>
-<div class="job"><span>May–Sep 2019</span><h3>Architect</h3><p>Opera Inversiones Urbanas, Bogotá. Commercial interiors for Boho Food Market in Bogotá, Medellín and Cali (10,000 m²): design, quantities and budgets, as part of the team.</p></div>
+<p class="pro">Urban planner and urban manager with more than six years of experience in public and private institutions and international teams. Experienced in leading projects with many stakeholders, participation processes and strategy development. Team-oriented, flexible and solution-focused.</p>
+<div class="job"><span>Feb–Nov 2025<small>10 months</small></span><h3>Urban Planner</h3><p><b>District Planning Secretariat, Bogotá.</b> Urban renewal regulation, five workshops and two urban walks for the Brazo Salitre Urban Forest, and a research collaboration with universities.</p></div>
+<div class="job"><span>2024<small>1 year</small></span><h3>Landscape Architect</h3><p><b>Arquitectonica GEO, Miami and Bogotá.</b> Led five public-space projects in Vietnam and the United States, with two international teams in different time zones.</p></div>
+<div class="job"><span>Oct 2022–Dec 2023<small>1 year, 2 months</small></span><h3>Urban Planner</h3><p><b>District Planning Secretariat, Bogotá.</b> Decree 524 of 2023 for the southeast sector: 32 neighbourhood projects, geospatial analysis and community workshops.</p></div>
+<div class="job"><span>Sep 2021–Sep 2022<small>1 year</small></span><h3>Urban Designer</h3><p><b>Bermúdez Arquitectos, Bogotá.</b> Seven projects with nature-based solutions, including public space for universities and housing.</p></div>
+<div class="job"><span>Jan–Sep 2021<small>8 months</small></span><h3>Landscape Designer</h3><p><b>Paissá Waterscapes, Granada and Bogotá.</b> Biopools, biofilters and rainwater harvesting in four projects, including the WCS research headquarters in Sucre, Colombia.</p></div>
+<div class="job"><span>Apr–Jun 2021<small>2 months</small></span><h3>Architect</h3><p><b>Burotec, Bogotá.</b> Freelance lead for the design and development of a 3,000 m² office renovation for Primax.</p></div>
+<div class="job"><span>Nov–Dec 2020<small>1 month</small></span><h3>Architect</h3><p><b>Urbanittá, Bogotá.</b> Landscape proposal for the Alma Viva metropolitan park competition in Villavicencio, as part of the design team.</p></div>
+<div class="job"><span>Jul–Nov 2020<br>Oct 2019–Apr 2020<small>1 year</small></span><h3>Architect</h3><p><b>RIR Arquitectos, Bogotá.</b> Design, development and construction of architecture and urban projects, as part of the team.</p></div>
+<div class="job"><span>May 2020<small>1 month</small></span><h3>Architect</h3><p><b>Madak Ingeniería, Bogotá.</b> Part of the team auditing the structuring of initiatives for Colombia’s Territorial Renewal Agency.</p></div>
+<div class="job"><span>May–Sep 2019<small>5 months</small></span><h3>Architect</h3><p><b>Opera Inversiones Urbanas, Bogotá.</b> Commercial interiors for Boho Food Market in Bogotá, Medellín and Cali (10,000 m²): design, quantities and budgets, as part of the team.</p></div>
 <div class="facts">
 <div><h3>Education</h3><p>MSc Urban Management, TU Berlin, since 2025 (DAAD scholarship)</p><p>Bachelor of Architecture, National University of Colombia, 2019</p><p>Exchange year, ENSA Paris La Villette, 2016–17, with a research fellowship and fieldwork in Paraguay</p></div>
 <div><h3>Languages</h3><p>Spanish, native</p><p>English C1, French B2, German A2</p></div>
@@ -171,7 +174,7 @@ nav{justify-content:flex-start;gap:0 18px}
 <ul><li><b>12</b> interviews held for the thesis</li><li><b>2nd</b> prize, Exploradatos Bogotá, for open-data analysis</li><li><b>5</b> students supervised in Water + City II</li></ul></div>
 <div class="more">
 <div><h3>An idea I proposed: planning research with universities, 2025</h3><p>At the District Planning Secretariat I proposed a collaboration with universities on urban renewal policy. I convinced a master’s programme director at the National University of Colombia and my own director to support it, then led and coordinated the work.</p></div>
-<div><h3>Water + City I and II, National University of Colombia</h3><p>Research on Bogotá’s wetlands (2018–19), then on water-sensitive city policy (2020–21). I wrote the second report, which the university published in book form.</p></div>
+<div><h3>Water + City I and II, National University of Colombia</h3><p>Research on Bogotá’s wetlands (2018–19), then on water-sensitive city policy (2020–21). I wrote the second report, which the university published in book form.</p><p class="books"><a href="https://drive.google.com/file/d/1lxq1sT7Ru63dubP0I8Q0qyeRI8L-PaTm/view?usp=sharing" target="_blank" rel="noopener">Read Water + City I</a><a href="https://drive.google.com/file/d/1EBcXf8gxk9G-N02Su73bb_L14E-N0anB/view?usp=sharing" target="_blank" rel="noopener">Read Water + City II</a></p></div>
 <div><h3>Exploradatos Bogotá, 2023</h3><p>Analysis of public space and trees per person in each locality, to measure progress on SDG target 11.7: access to green and public space for everyone.</p></div>
 <div><h3>Studies at TU Berlin</h3><p>Water and energy impacts of a hyperscale data centre in Wisconsin (group work), Bogotá’s cut-flower region, integration of Venezuelan migrants, and urban food forests.</p></div>
 </div></div></section>
