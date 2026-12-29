@@ -50,19 +50,22 @@ nav a:hover{text-decoration:underline}
 .pics button:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
 .pics img{width:100%;height:auto}
 .sq img{aspect-ratio:1;object-fit:cover}.r2 img{aspect-ratio:4/3;object-fit:cover}
+.duo{display:grid;grid-template-columns:var(--a) var(--b);gap:26px 18px;align-items:start}
+.round img{aspect-ratio:1;object-fit:cover;border-radius:50%}
 .fit img{aspect-ratio:4/3;object-fit:contain}
 #wetland .fit img{aspect-ratio:2}
 figcaption{font-size:15px;line-height:1.35;margin-top:8px}
 figcaption small{display:block;font-size:13px;color:var(--soft)}
 .exp{padding-block:clamp(52px,6.4vw,92px)}
 .exp h2{margin-bottom:14px}
+.exp .edu{margin:clamp(48px,5.6vw,80px) 0 24px}
 .exp .pro{max-width:49em;margin-bottom:28px;text-wrap:pretty}
 .job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,6fr);gap:4px 32px;padding:16px 0;border-top:1px solid var(--line)}
 .job span{color:var(--soft)}
 .job small{display:block;font-size:13px;color:#737874}
 .job p b{color:var(--terra)}
 .books a{font-weight:700;margin-right:20px;display:inline-block;padding-block:4px}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:44px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 40px;margin-top:44px}
 .facts h3{border-left:3px solid var(--gold);padding-left:12px}
 .facts p{margin-top:8px;font-size:16px}
 .res{background:#fcdfb999;padding-block:clamp(52px,6.4vw,92px)}
@@ -90,51 +93,19 @@ figcaption sup{line-height:0}figcaption sup a{text-decoration:none;padding:6px 6
 .hero::before{background:linear-gradient(#b8472a8c,#b8472ae6 45%,#b8472ae6 80%,#b8472a80)}
 nav{justify-content:flex-start;gap:0 18px}
 }
-@media(max-width:560px){.w3,.w2{grid-column:span 6}.sq img{aspect-ratio:4/3}nav a{font-size:16px}}
+@media(max-width:560px){.w3,.w2{grid-column:span 6}.duo{grid-template-columns:minmax(0,1fr)}.round{max-width:280px}.sq img{aspect-ratio:4/3}nav{gap:0;justify-content:space-between}nav a{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="hero" id="top"><img class="ph" src="img/bogota-aerial.jpg" alt="Aerial view of Bogotá with the hills behind">
-<div class="in"><nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#contact">Contact</a></nav>
+<div class="in"><nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Research</a><a href="#contact">Contact</a></nav>
 <h1>Natalia Carolina Acosta Bello</h1>
 <p class="d">Urban designer and planner, trained as an architect. I design public space, landscape and neighbourhoods with the people who live in them, and turn city plans into drawings, maps and booklets people can use.</p>
 <a class="go" href="#projects">See the projects</a></div>
 <small>Bogotá. Photo: Natalia Acosta Bello</small></header>
 <main>
-<div class="idx" id="projects"><div class="in"><a href="#dctib"><span>2022</span>Science, Technology and Innovation District</a><a href="#wetland"><span>2018</span>Wetland and Housing</a><a href="#southeast"><span>2022–23</span>Southeast Sector, Decree 524</a><a href="#salitre"><span>2025</span>Brazo Salitre Urban Forest</a></div></div>
-<section class="proj " id="dctib"><div class="in">
-<p class="tag"><b>2022</b><span>Professional practice</span></p>
-<div class="txt"><h2>Science, Technology and Innovation District</h2><p class="meta">Master plan and building, private competition, Bogotá<br>Bermúdez Arquitectos and OMA</p>
-<p>A green ring, a linear park over a buried avenue and four plazas open the district to the city, planted with native species.</p>
-<p><b>My role:</b> concept and development of the urban and landscape proposal, as a member of the design and drawing team.</p></div>
-<div class="pics">
-<figure class="w6 r1"><button><img src="img/dctib-street.jpg" alt="Street-level render of the timber-coloured towers behind trees and people"></button><figcaption>The district from the street<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w2 sq"><button><img src="img/dctib-plan.jpg" alt="Master plan drawing with streets, green areas and land uses"></button><figcaption>Master plan<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w2 sq"><button><img src="img/dctib-building.jpg" alt="Aerial render of the proposed towers beside a tree-lined park"></button><figcaption>Building and plazas<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w2 sq"><button><img src="img/dctib-passage.jpg" alt="Render of a planted passage between two timber-coloured buildings joined by a bridge"></button><figcaption>Passage between the buildings<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-</div></div></section>
-<section class="proj " id="wetland"><div class="in">
-<p class="tag"><b>2018</b><span>Individual bachelor’s thesis</span></p>
-<div class="txt"><h2>Wetland and Housing</h2><p class="meta">Urban design, Juan Amarillo wetland, Bogotá<br>National University of Colombia</p>
-<p>Juan Amarillo is the largest wetland in Bogotá, yet the housing around it turns its back on the water.</p>
-<p>My plan borrows the idea of the ecotone, the transition zone between two ecosystems, and turns a hard edge into a gradual change: water, reserve, public facilities, green corridors, neighbourhood.</p>
-<p>Drawn at four scales, from the savanna to the building, with AutoCAD, Rhinoceros and Adobe Suite.</p></div>
-<div class="pics">
-<figure class="w6"><button><img src="img/wetland-plan.jpg" alt="Axonometric drawing of a neighbourhood around a wetland, with housing blocks, trees, water and a raised walkway"></button><figcaption>Proposal for the wetland edge<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w3 fit"><button><img src="img/wetland-ecotone.jpg" alt="Diagram of a hard edge between wetland and city becoming a gradual transition"></button><figcaption>The ecotone concept<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w3 fit"><button><img src="img/wetland-history.jpg" alt="Two circular maps comparing hills and wetlands in Bogotá in 1650 BC and 2015"></button><figcaption>Bogotá in 1650 BC and in 2015<sup><a href="#credits" aria-label="See image credits">*</a></sup><small>Data: elespectador.com, 2016</small></figcaption></figure>
-</div></div></section>
-<section class="proj " id="southeast"><div class="in">
-<p class="tag"><b>2022–23</b><span>Professional practice</span></p>
-<div class="txt"><h2>Southeast Sector, Decree 524 of 2023</h2><p class="meta">Local planning units, Bogotá<br>District Planning Secretariat</p>
-<p>Workshops with hundreds of participants helped define 32 neighbourhood projects for one of the city’s most underserved areas: parks, facilities and streets within a 30-minute city.</p>
-<p><b>My role:</b> project concepts, geodatabase, co-creation workshops, six community tables that I led, and the plans and images of the technical document.</p></div>
-<div class="pics">
-<figure class="w6"><button><img src="img/southeast-section.jpg" alt="Collage section of a neighbourhood square with trees, a playground, people and brick buildings"></button><figcaption>Section of the square in Tunjuelito<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w3 fit"><button><img src="img/decree-axon.jpg" alt="Axonometric drawing of a creek park between city blocks with new public facilities"></button><figcaption>A park along the Zanjón de la Estrella creek<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-<figure class="w3 r2"><button><img src="img/decree-map.jpg" alt="Printed map of the southeast sector with routes and notes drawn by hand"></button><figcaption>Working map, marked up by hand<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
-</div></div></section>
+<div class="idx" id="projects"><div class="in"><a href="#salitre"><span>2025</span>Brazo Salitre Urban Forest</a><a href="#southeast"><span>2022–23</span>Southeast Sector, Decree 524</a><a href="#dctib"><span>2022</span>Science, Technology and Innovation District</a><a href="#wetland"><span>2018</span>Wetland and Housing</a></div></div>
 <section class="proj " id="salitre"><div class="in">
 <p class="tag"><b>2025</b><span>Professional practice</span></p>
 <div class="txt"><h2>Brazo Salitre Urban Forest</h2><p class="meta">Participation and visual material, Bogotá<br>District Planning Secretariat</p>
@@ -145,6 +116,57 @@ nav{justify-content:flex-start;gap:0 18px}
 <figure class="w6"><button><img src="img/salitre-map.jpg" alt="Illustrated map in Spanish of the walk along the forest with four stops"></button><figcaption>Map of the urban walk<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
 <figure class="w3 r2"><button><img src="img/salitre-forest.jpg" alt="Residents sitting in a circle under trees during a workshop"></button><figcaption>Session in the forest<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
 <figure class="w3 r2"><button><img src="img/salitre-booklet.jpg" alt="Cover of the Brazo Salitre recommendations booklet"></button><figcaption>Booklet of recommendations<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+</div></div></section>
+<section class="proj " id="southeast"><div class="in">
+<p class="tag"><b>2022–23</b><span>Professional practice</span></p>
+<div class="txt"><h2>Southeast Sector, Decree 524 of 2023</h2><p class="meta">Local planning units, Bogotá<br>District Planning Secretariat</p>
+<p>Workshops with hundreds of participants helped define 32 neighbourhood projects for one of the city’s most underserved areas: parks, facilities and streets within a 30-minute city.</p>
+<p><b>My role:</b> project concepts, geodatabase, co-creation workshops, six community tables that I led, and the plans and images of the technical document.</p></div>
+<div class="pics">
+<figure class="w6"><button><img src="img/decree-estrella-axon.jpg" alt="Axonometric drawing of a creek park between city blocks, with new public facilities and street types" loading="lazy"></button><figcaption>Zanjón de la Estrella: a new park and public facilities along the creek<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w6"><button><img src="img/decree-estrella-section.jpg" alt="Section across the creek with a new building on the left and trees on both banks" loading="lazy"></button><figcaption>Section across the Zanjón de la Estrella<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w6"><button><img src="img/decree-cortijo-section.jpg" alt="Long section of a hillside creek with two new buildings and the city behind" loading="lazy"></button><figcaption>Section across the Zanjón El Cortijo<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<div class="w6 duo" style="--a:1340fr;--b:1187fr">
+<figure class=""><button><img src="img/decree-cortijo-axon.jpg" alt="Axonometric drawing of a large park with sports facilities, water tanks and a creek" loading="lazy"></button><figcaption>Sierra Morena water tanks: a metropolitan park for sport<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class=""><button><img src="img/decree-tunjuelito-axon.jpg" alt="Axonometric drawing of a neighbourhood with a small square, a market and calmed streets" loading="lazy"></button><figcaption>Tunjuelito: a new square beside the market<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
+<figure class="w6"><button><img src="img/decree-tunjuelito-section.jpg" alt="Long section of a street with the renewed market, brick buildings, a square and a playground" loading="lazy"></button><figcaption>Section of the market and square in Tunjuelito<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+</div></div></section>
+<section class="proj " id="dctib"><div class="in">
+<p class="tag"><b>2022</b><span>Professional practice</span></p>
+<div class="txt"><h2>Science, Technology and Innovation District</h2><p class="meta">Master plan and building, private competition, Bogotá<br>Bermúdez Arquitectos and OMA</p>
+<p>A green ring, a linear park over a buried avenue and four plazas open the district to the city, planted with native species.</p>
+<p><b>My role:</b> concept and development of the urban and landscape proposal, as a member of the design and drawing team.</p></div>
+<div class="pics">
+<figure class="w6"><button><img src="img/dctib-aerial.jpg" alt="Aerial render of the district master plan" loading="lazy"></button><figcaption>The master plan in the city<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<div class="w6 duo" style="--a:1447fr;--b:1778fr">
+<figure class=""><button><img src="img/dctib-plan.jpg" alt="Master plan drawing with streets, green areas and land uses" loading="lazy"></button><figcaption>Master plan<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class=""><button><img src="img/dctib-building.jpg" alt="Aerial render of the proposed towers beside a tree-lined park" loading="lazy"></button><figcaption>The building and its plazas<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
+<div class="w6 duo" style="--a:1243fr;--b:611fr">
+<figure class=""><button><img src="img/dctib-uses.jpg" alt="Drawing of the district with coloured land uses linked by dashed lines" loading="lazy"></button><figcaption>Links between existing activities and the district<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class=""><button><img src="img/dctib-layers.jpg" alt="Three stacked layers of the master plan in purple, orange and green" loading="lazy"></button><figcaption>Approaches of the master plan<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
+<figure class="w6"><button><img src="img/dctib-street.jpg" alt="Street-level render of the timber-coloured towers behind trees and people" loading="lazy"></button><figcaption>The district from the street<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<div class="w6 duo" style="--a:1026fr;--b:1250fr">
+<figure class=""><button><img src="img/dctib-passage.jpg" alt="Render of a planted passage between two timber-coloured buildings joined by a bridge" loading="lazy"></button><figcaption>Passage between the buildings<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class=""><button><img src="img/dctib-ground.jpg" alt="Ground-floor plan of the triangular block with trees and surrounding streets" loading="lazy"></button><figcaption>Urban plan of the building<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
+<div class="w6 duo" style="--a:2726fr;--b:2240fr">
+<figure class=""><button><img src="img/dctib-components.jpg" alt="Three diagrams of the triangular block showing connections, green areas and planted plazas" loading="lazy"></button><figcaption>Urban components of the building<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class=""><button><img src="img/dctib-planting.jpg" alt="Section showing the proposed tree species with Spanish and botanical names" loading="lazy"></button><figcaption>Planting section<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure></div>
+</div></div></section>
+<section class="proj " id="wetland"><div class="in">
+<p class="tag"><b>2018</b><span>Individual bachelor’s thesis</span></p>
+<div class="txt"><h2>Wetland and Housing</h2><p class="meta">Urban design, Juan Amarillo wetland, Bogotá<br>National University of Colombia</p>
+<p>Bogotá’s hills and wetlands once covered about 50,000 hectares. By 2015 about 700 were left. Juan Amarillo is the largest wetland in the city, yet the housing around it turns its back on the water.</p>
+<p>My plan borrows the idea of the ecotone, the transition zone between two ecosystems, and turns a hard edge into a gradual change: water, reserve, public facilities, green corridors, neighbourhood.</p>
+<p>The work has three phases, study, hypothesis and project, at four scales: savanna, wetland, neighbourhood and building. Drawn with AutoCAD, Rhinoceros and Adobe Suite.</p></div>
+<div class="pics">
+<figure class="w6"><button><img src="img/wetland-plan.jpg" alt="Axonometric drawing of a neighbourhood around a wetland, with housing blocks, trees, water and a raised walkway" loading="lazy"></button><figcaption>Proposal for the wetland edge<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w2 round"><button><img src="img/wetland-axis.jpg" alt="View of a path between trees" loading="lazy"></button><figcaption>Ecological axis for walking, cycling and the tram<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w2 round"><button><img src="img/wetland-link.jpg" alt="View from above of a winding path through gardens between buildings" loading="lazy"></button><figcaption>Link between the proposed tram stops<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w2 round"><button><img src="img/wetland-greenhouse.jpg" alt="View of greenhouses with plants on a raised structure" loading="lazy"></button><figcaption>Greenhouses and gardening centres on the transport axis<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w3 fit"><button><img src="img/wetland-ecotone.jpg" alt="Diagram of a hard edge between wetland and city becoming a gradual transition" loading="lazy"></button><figcaption>The ecotone concept<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w3 fit"><button><img src="img/wetland-history.jpg" alt="Two circular maps comparing hills and wetlands in Bogotá in 1650 BC and 2015" loading="lazy"></button><figcaption>Bogotá in 1650 BC and in 2015<sup><a href="#credits" aria-label="See image credits">*</a></sup><small>Data: elespectador.com, 2016</small></figcaption></figure>
+<figure class="w3"><button><img src="img/wetland-metropolitan.jpg" alt="Ten maps of housing, industry, urban pressure, ecological structure and transport around Bogotá" loading="lazy"></button><figcaption>Study at metropolitan scale: housing, industry, urban pressure, ecological structure and transport<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
+<figure class="w3"><button><img src="img/wetland-zone.jpg" alt="Six layered maps of the area around the wetland with short notes in Spanish" loading="lazy"></button><figcaption>Study at local scale: weaknesses and strengths of the area<sup><a href="#credits" aria-label="See image credits">*</a></sup></figcaption></figure>
 </div></div></section>
 <section class="exp" id="experience"><div class="in">
 <h2>Experience</h2>
@@ -159,12 +181,17 @@ nav{justify-content:flex-start;gap:0 18px}
 <div class="job"><span>Jul–Nov 2020<br>Oct 2019–Apr 2020<small>1 year</small></span><h3>Architect</h3><p><b>RIR Arquitectos, Bogotá.</b> Design, development and construction of architecture and urban projects, as part of the team.</p></div>
 <div class="job"><span>May 2020<small>1 month</small></span><h3>Architect</h3><p><b>Madak Ingeniería, Bogotá.</b> Part of the team auditing the structuring of initiatives for Colombia’s Territorial Renewal Agency.</p></div>
 <div class="job"><span>May–Sep 2019<small>5 months</small></span><h3>Architect</h3><p><b>Opera Inversiones Urbanas, Bogotá.</b> Commercial interiors for Boho Food Market in Bogotá, Medellín and Cali (10,000 m²): design, quantities and budgets, as part of the team.</p></div>
+<h2 class="edu" id="education">Education</h2>
+<div class="job"><span>Since Oct 2025</span><h3>MSc Urban Management</h3><p><b>Technische Universität Berlin.</b> DAAD scholarship. Master’s thesis in progress on land-use planning, electricity planning and data centres around Bogotá.</p></div>
+<div class="job"><span>Feb 2013–Jun 2019</span><h3>Bachelor of Architecture</h3><p><b>National University of Colombia, Bogotá.</b> Grade average 4.4 out of 5. Individual thesis: <a href="#wetland">Wetland and Housing</a>, an urban plan for the Juan Amarillo wetland.</p></div>
+<div class="job"><span>Sep 2016–Jul 2017</span><h3>Exchange year in architecture</h3><p><b>ENSA Paris La Villette, Paris.</b> Research fellowship, with fieldwork alongside government actors and Indigenous and Mennonite communities in Filadelfia, Paraguay.</p></div>
+<div class="job"><span>Aug 2020–Jan 2021</span><h3>Landscape Leadership</h3><p><b>WageningenX.</b> Certified online course.</p></div>
+<div class="job"><span>Apr–Sep 2020</span><h3>Landscape Ecology</h3><p><b>ETHX.</b> Certified online course.</p></div>
+<div class="job"><span>Feb–Apr 2020</span><h3>Rethink the City</h3><p><b>DelftX.</b> Certified online course on new approaches to global and local urban challenges.</p></div>
 <div class="facts">
-<div><h3>Education</h3><p>MSc Urban Management, TU Berlin, since 2025 (DAAD scholarship)</p><p>Bachelor of Architecture, National University of Colombia, 2019</p><p>Exchange year, ENSA Paris La Villette, 2016–17, with a research fellowship and fieldwork in Paraguay</p></div>
 <div><h3>Languages</h3><p>Spanish, native</p><p>English C1, French B2, German A2</p></div>
 <div><h3>Software</h3><p>AutoCAD, Rhinoceros, Revit, SketchUp, InDesign, Illustrator, Photoshop, Lightroom, ArcGIS, QGIS, Excel, Word, PowerPoint, Microsoft Project, ClickUp</p></div>
 <div><h3>How I work</h3><p>Teamwork in international and interdisciplinary teams, responsibility in managing project timelines, empathy and active listening with communities, initiative, and adaptability across public, private and academic settings</p></div>
-<div><h3>Further training</h3><p>Landscape Leadership, WageningenX, 2021</p><p>Landscape Ecology, ETHX, 2020</p><p>Rethink the City, DelftX, 2020</p></div>
 <div><h3>Volunteering</h3><p>Ecological restoration, Cerros de Bogotá Foundation, 2023</p><p>Rapporteur, Global Landscapes Forum Amazonia, 2021</p><p>Lecturer, Water + City international workshops, 2017 and 2018</p></div>
 </div></div></section>
 <section class="res" id="research"><div class="in">
